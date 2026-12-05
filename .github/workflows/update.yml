@@ -1,0 +1,46 @@
+# Re-fetches FAO's Global Forest Resources Assessment bulk download (FRA platform) and rebuilds data/*.csv.
+# FRA reports every five years (2025 is the latest), but FAO revises country submissions on the platform in
+# between, so this runs monthly (11th, UTC). When the data changed it pushes a review branch and opens an
+# issue instead of committing to main, because README.md and the datapackage.json descriptions and chart
+# labels quote figures. The fetch fails loudly on any HTTP error or short download, and the build fails, and
+# nothing is pushed, if the shape of the source changes.
+name: update
+on:
+  schedule:
+    - cron: "17 5 11 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch FRA data
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: If the data changed, push a review branch and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to do"
+            exit 0
+          fi
+          branch="refresh/$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/ archive/
+          git commit -m "Rebuild from new FRA data"
+          git push origin "$branch"
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "New forest-area data on $branch" --body "The monthly refresh found changed FRA data and pushed it to \`$branch\`. Before merging: update README.md (lede, What stands out, caveats), the datapackage.json description and the view titles, descriptions, label annotations and thresholds (the 1990-2025 loss and gain cut-offs), and fact-check any changed headline number (node scripts/recompute.mjs). If FAO has published a new assessment cycle (FRA 2030), change cycleName in scripts/fetch.mjs and the year lists in scripts/build.mjs. Diff: $(cat /tmp/stat.txt)"

@@ -1,0 +1,1417 @@
+iso3,name,fao_region,fao_subregion,year,forest_area_ha,forest_area_mha,forest_pct_land,land_area_ha,naturally_regenerating_ha,planted_ha,primary_ha,forest_area_source
+AFG,Afghanistan,Asia,Western and Central Asia,1990,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+AFG,Afghanistan,Asia,Western and Central Asia,2000,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+AFG,Afghanistan,Asia,Western and Central Asia,2010,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+AFG,Afghanistan,Asia,Western and Central Asia,2015,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+AFG,Afghanistan,Asia,Western and Central Asia,2020,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+AFG,Afghanistan,Asia,Western and Central Asia,2025,1209440,1.209,1.85,65223000,1209440,0,,FAO estimate
+ALB,Albania,Europe,,1990,788800,0.789,28.79,2740000,,,84800,reported
+ALB,Albania,Europe,,2000,769300,0.769,28.08,2740000,,,84800,reported
+ALB,Albania,Europe,,2010,782070,0.782,28.54,2740000,,,84800,reported
+ALB,Albania,Europe,,2015,797180,0.797,29.09,2740000,,,84800,reported
+ALB,Albania,Europe,,2020,941000,0.941,34.34,2740000,,,84800,reported
+ALB,Albania,Europe,,2025,941000,0.941,34.34,2740000,,,84800,reported
+DZA,Algeria,Africa,Northern Africa,1990,1714960,1.715,0.72,238174000,1464210,250750,0,reported
+DZA,Algeria,Africa,Northern Africa,2000,1708220,1.708,0.72,238174000,1451220,257000,0,reported
+DZA,Algeria,Africa,Northern Africa,2010,1701470,1.701,0.71,238174000,1438220,263250,0,reported
+DZA,Algeria,Africa,Northern Africa,2015,1698100,1.698,0.71,238174100,1431720,266380,0,reported
+DZA,Algeria,Africa,Northern Africa,2020,1694730,1.695,0.71,238174100,1425220,269510,0,reported
+DZA,Algeria,Africa,Northern Africa,2025,1691360,1.691,0.71,238174100,1418720,272640,0,reported
+ASM,American Samoa,Oceania,,1990,18070,0.018,90.35,20000,18070,0,7900,reported
+ASM,American Samoa,Oceania,,2000,17730,0.018,88.65,20000,17730,0,5300,reported
+ASM,American Samoa,Oceania,,2010,16190,0.016,80.95,20000,16190,0,2690,reported
+ASM,American Samoa,Oceania,,2015,15850,0.016,79.25,20000,15850,0,1380,reported
+ASM,American Samoa,Oceania,,2020,15850,0.016,79.25,20000,15850,0,90,reported
+ASM,American Samoa,Oceania,,2025,15850,0.016,79.25,20000,15850,0,90,reported
+AND,Andorra,Europe,,1990,17690,0.018,37.64,47000,17690,0,0,reported
+AND,Andorra,Europe,,2000,17290,0.017,36.79,47000,17290,0,0,reported
+AND,Andorra,Europe,,2010,18080,0.018,38.47,47000,18080,0,0,reported
+AND,Andorra,Europe,,2015,18290,0.018,38.91,47000,18290,0,0,reported
+AND,Andorra,Europe,,2020,18160,0.018,38.64,47000,18160,0,0,reported
+AND,Andorra,Europe,,2025,18220,0.018,38.77,47000,18220,0,0,reported
+AGO,Angola,Africa,Eastern and Southern Africa,1990,77533290,77.533,62.19,124670000,77417910,115380,30224150,reported
+AGO,Angola,Africa,Eastern and Southern Africa,2000,76013080,76.013,60.97,124670000,75919390,93640,29633360,reported
+AGO,Angola,Africa,Eastern and Southern Africa,2010,70912780,70.913,56.88,124670000,70844210,68560,27645160,reported
+AGO,Angola,Africa,Eastern and Southern Africa,2015,68362630,68.363,54.83,124670000,68302490,60140,26651060,reported
+AGO,Angola,Africa,Eastern and Southern Africa,2020,65812480,65.812,52.79,124670000,65754590,57890,25656960,reported
+AGO,Angola,Africa,Eastern and Southern Africa,2025,63262330,63.262,50.74,124670000,63206690,55640,24662860,reported
+AIA,Anguilla,North and Central America,Caribbean,1990,5500,0.005,61.11,9000,,,,FAO estimate
+AIA,Anguilla,North and Central America,Caribbean,2000,5500,0.005,61.11,9000,,,,FAO estimate
+AIA,Anguilla,North and Central America,Caribbean,2010,5500,0.005,61.11,9000,,,,FAO estimate
+AIA,Anguilla,North and Central America,Caribbean,2015,5500,0.005,61.11,9000,,,,FAO estimate
+AIA,Anguilla,North and Central America,Caribbean,2020,5500,0.005,61.11,9000,,,,FAO estimate
+AIA,Anguilla,North and Central America,Caribbean,2025,5500,0.005,61.11,9000,,,,FAO estimate
+ATG,Antigua and Barbuda,North and Central America,Caribbean,1990,10110,0.01,22.98,44000,10110,0,0,reported
+ATG,Antigua and Barbuda,North and Central America,Caribbean,2000,9450,0.009,21.48,44000,9450,0,0,reported
+ATG,Antigua and Barbuda,North and Central America,Caribbean,2010,8780,0.009,19.95,44000,8780,0,0,reported
+ATG,Antigua and Barbuda,North and Central America,Caribbean,2015,8450,0.008,19.2,44000,8450,0,0,reported
+ATG,Antigua and Barbuda,North and Central America,Caribbean,2020,8120,0.008,18.45,44000,8120,0,0,reported
+ATG,Antigua and Barbuda,North and Central America,Caribbean,2025,7790,0.008,17.7,44000,7790,0,0,reported
+ARG,Argentina,South America,,1990,55989620,55.99,20.46,273669000,55220620,769000,,reported
+ARG,Argentina,South America,,2000,53442220,53.442,19.53,273669000,52362220,1080000,,reported
+ARG,Argentina,South America,,2010,49727450,49.727,18.17,273669000,48534450,1193000,,reported
+ARG,Argentina,South America,,2015,48444020,48.444,17.7,273669000,47154020,1290000,,reported
+ARG,Argentina,South America,,2020,47495590,47.496,17.36,273669000,46194590,1301000,,reported
+ARG,Argentina,South America,,2025,46672390,46.672,17.05,273669000,45307390,1365000,,reported
+ARM,Armenia,Asia,Western and Central Asia,1990,334730,0.335,11.76,2847000,133890,200840,20080,reported
+ARM,Armenia,Asia,Western and Central Asia,2000,332640,0.333,11.68,2847000,133060,199590,19960,reported
+ARM,Armenia,Asia,Western and Central Asia,2010,332290,0.332,11.67,2847000,132920,199370,19940,reported
+ARM,Armenia,Asia,Western and Central Asia,2015,334200,0.334,11.74,2847000,133200,201000,19980,reported
+ARM,Armenia,Asia,Western and Central Asia,2020,334020,0.334,11.73,2847000,133480,200210,20020,reported
+ARM,Armenia,Asia,Western and Central Asia,2025,334100,0.334,11.74,2847000,133750,200350,20060,reported
+ABW,Aruba,North and Central America,Caribbean,1990,490,0,2.72,18000,490,0,,FAO estimate
+ABW,Aruba,North and Central America,Caribbean,2000,490,0,2.72,18000,490,0,,FAO estimate
+ABW,Aruba,North and Central America,Caribbean,2010,490,0,2.72,18000,490,0,,FAO estimate
+ABW,Aruba,North and Central America,Caribbean,2015,490,0,2.72,18000,490,0,,FAO estimate
+ABW,Aruba,North and Central America,Caribbean,2020,490,0,2.72,18000,490,0,,FAO estimate
+ABW,Aruba,North and Central America,Caribbean,2025,490,0,2.72,18000,490,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,1990,2020,0.002,5.18,39000,2020,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,2000,2020,0.002,5.18,39000,2020,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,2010,2020,0.002,5.18,39000,2020,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,2015,2020,0.002,5.18,39000,2020,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,2020,2020,0.002,5.18,39000,2020,0,,FAO estimate
+SHN,"Ascension, Saint Helena and Tristan da Cunha",Africa,Western and Central Africa,2025,2020,0.002,5.18,39000,2020,0,,FAO estimate
+AUS,Australia,Oceania,,1990,134574650,134.575,17.52,768230000,133551750,1022900,15091350,reported
+AUS,Australia,Oceania,,2000,132907290,132.907,17.3,768230000,131422590,1484700,15091260,reported
+AUS,Australia,Oceania,,2010,131171140,131.171,17.07,768230000,128855590,2315550,15091570,reported
+AUS,Australia,Oceania,,2015,132507520,132.508,17.25,768230000,130224210,2283310,15091680,reported
+AUS,Australia,Oceania,,2020,133291130,133.291,17.33,769202000,131204220,2086910,15091110,reported
+AUS,Australia,Oceania,,2025,133561590,133.562,17.36,769202000,131504450,2057140,15091450,reported
+AUT,Austria,Europe,,1990,3775670,3.776,45.75,8252000,2298110,1477560,63000,reported
+AUT,Austria,Europe,,2000,3838140,3.838,46.51,8252000,2398640,1439500,63000,reported
+AUT,Austria,Europe,,2010,3861640,3.862,46.8,8252000,2490790,1370850,63000,reported
+AUT,Austria,Europe,,2015,3875730,3.876,46.97,8252000,2524130,1351600,63000,reported
+AUT,Austria,Europe,,2020,3889820,3.89,47.14,8252000,2557470,1332350,63000,reported
+AUT,Austria,Europe,,2025,3903910,3.904,47.31,8252000,2590800,1313100,63000,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,1990,944740,0.945,11.35,8321700,651870,292870,,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,2000,987220,0.987,11.95,8260500,681180,306040,,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,2010,1032490,1.032,12.49,8265600,743400,289100,,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,2015,1077890,1.078,13.04,8266300,754520,323370,,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,2020,1161190,1.161,14.05,8264600,857500,303690,,reported
+AZE,Azerbaijan,Asia,Western and Central Asia,2025,1213660,1.214,14.69,8264600,905630,308030,,reported
+BHS,Bahamas,North and Central America,Caribbean,1990,509860,0.51,50.94,1001000,509860,0,0,reported
+BHS,Bahamas,North and Central America,Caribbean,2000,509860,0.51,50.94,1001000,509860,0,0,reported
+BHS,Bahamas,North and Central America,Caribbean,2010,509860,0.51,50.94,1001000,509860,0,0,reported
+BHS,Bahamas,North and Central America,Caribbean,2015,509860,0.51,50.94,1001000,509860,0,0,reported
+BHS,Bahamas,North and Central America,Caribbean,2020,509860,0.51,50.94,1001000,509860,0,0,reported
+BHS,Bahamas,North and Central America,Caribbean,2025,509860,0.51,50.94,1001000,509860,0,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,1990,1370,0.001,1.99,69000,60,1310,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,2000,1370,0.001,1.93,71000,60,1310,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,2010,1370,0.001,1.8,76200,60,1310,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,2015,1370,0.001,1.76,77800,60,1310,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,2020,1970,0.002,2.51,78500,60,1910,0,reported
+BHR,Bahrain,Asia,Western and Central Asia,2025,4370,0.004,5.57,78500,60,4310,0,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,1990,1985310,1.985,15.25,13017000,1895540,89770,,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,2000,1920330,1.92,14.75,13017000,1845160,75170,,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,2010,1888240,1.888,14.51,13017000,1816310,71930,,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,2015,1883300,1.883,14.47,13017000,1725210,158090,,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,2020,1878360,1.878,14.43,13017000,1634250,244210,,reported
+BGD,Bangladesh,Asia,South and Southeast Asia,2025,1873420,1.873,14.39,13017000,1543160,330350,,reported
+BRB,Barbados,North and Central America,Caribbean,1990,6300,0.006,14.65,43000,6300,0,0,reported
+BRB,Barbados,North and Central America,Caribbean,2000,6300,0.006,14.65,43000,6300,0,0,reported
+BRB,Barbados,North and Central America,Caribbean,2010,6300,0.006,14.65,43000,6300,0,0,reported
+BRB,Barbados,North and Central America,Caribbean,2015,6300,0.006,14.65,43000,6300,0,0,reported
+BRB,Barbados,North and Central America,Caribbean,2020,6300,0.006,14.65,43000,6300,0,0,reported
+BRB,Barbados,North and Central America,Caribbean,2025,6300,0.006,14.65,43000,6300,0,0,reported
+BLR,Belarus,Europe,,1990,7780000,7.78,38.34,20292800,6576430,1203570,134820,FAO estimate
+BLR,Belarus,Europe,,2000,8273000,8.273,40.78,20284800,6413230,1860600,134680,FAO estimate
+BLR,Belarus,Europe,,2010,8630000,8.63,42.53,20290200,6483720,2146280,134860,FAO estimate
+BLR,Belarus,Europe,,2015,8633500,8.633,42.53,20297800,6421600,2211900,134850,FAO estimate
+BLR,Belarus,Europe,,2020,8843050,8.843,43.57,20298000,6611060,2231990,134690,FAO estimate
+BLR,Belarus,Europe,,2025,8975400,8.975,44.22,20298000,6710010,2265390,134800,FAO estimate
+BEL,Belgium,Europe,,1990,677400,0.677,22.37,3028000,231100,446300,0,reported
+BEL,Belgium,Europe,,2000,667300,0.667,22.04,3028000,259200,407900,0,reported
+BEL,Belgium,Europe,,2010,689870,0.69,22.78,3028000,283400,406370,0,reported
+BEL,Belgium,Europe,,2015,689300,0.689,22.76,3028000,251200,438200,0,reported
+BEL,Belgium,Europe,,2020,670520,0.671,22.14,3028000,243300,427220,0,reported
+BEL,Belgium,Europe,,2025,670520,0.671,22.14,3028000,243300,427220,0,reported
+BLZ,Belize,North and Central America,Central America,1990,1579830,1.58,69.26,2281000,1578530,1310,1441500,reported
+BLZ,Belize,North and Central America,Central America,2000,1503930,1.504,65.93,2281000,1502620,1310,1390330,reported
+BLZ,Belize,North and Central America,Central America,2010,1428030,1.428,62.61,2281000,1426720,1310,1343580,reported
+BLZ,Belize,North and Central America,Central America,2015,1390370,1.39,60.95,2281000,1389060,1310,1300860,reported
+BLZ,Belize,North and Central America,Central America,2020,1352710,1.353,59.3,2281000,1351410,1310,1243050,reported
+BLZ,Belize,North and Central America,Central America,2025,1315050,1.315,57.65,2281000,1313750,1310,1196510,reported
+BEN,Benin,Africa,Western and Central Africa,1990,6980120,6.98,61.9,11276000,6893490,86630,3570870,reported
+BEN,Benin,Africa,Western and Central Africa,2000,5674270,5.674,50.32,11276000,5620730,53540,2645110,reported
+BEN,Benin,Africa,Western and Central Africa,2010,4264220,4.264,37.82,11276000,4224770,39450,1752800,reported
+BEN,Benin,Africa,Western and Central Africa,2015,3507090,3.507,31.1,11276000,3465190,41900,1323370,reported
+BEN,Benin,Africa,Western and Central Africa,2020,3320180,3.32,29.44,11276000,3278010,42180,1264180,reported
+BEN,Benin,Africa,Western and Central Africa,2025,3133270,3.133,27.79,11276000,3090820,42440,1205010,reported
+BMU,Bermuda,North and Central America,Caribbean,1990,780,0.001,14.44,5400,,,,FAO estimate
+BMU,Bermuda,North and Central America,Caribbean,2000,780,0.001,14.44,5400,,,,FAO estimate
+BMU,Bermuda,North and Central America,Caribbean,2010,780,0.001,14.44,5400,,,,FAO estimate
+BMU,Bermuda,North and Central America,Caribbean,2015,780,0.001,14.44,5400,,,,FAO estimate
+BMU,Bermuda,North and Central America,Caribbean,2020,780,0.001,14.44,5400,,,,FAO estimate
+BMU,Bermuda,North and Central America,Caribbean,2025,780,0.001,14.44,5400,,,,FAO estimate
+BTN,Bhutan,Asia,South and Southeast Asia,1990,2506720,2.507,53.65,4672300,2487290,19430,413000,reported
+BTN,Bhutan,Asia,South and Southeast Asia,2000,2606000,2.606,65.48,3980000,2586470,19540,413000,reported
+BTN,Bhutan,Asia,South and Southeast Asia,2010,2705290,2.705,70.97,3811700,2685540,19750,413040,reported
+BTN,Bhutan,Asia,South and Southeast Asia,2015,2715180,2.715,71.23,3811700,2694910,20270,413000,reported
+BTN,Bhutan,Asia,South and Southeast Asia,2020,2717160,2.717,71.24,3814000,2696780,20380,413000,reported
+BTN,Bhutan,Asia,South and Southeast Asia,2025,2674740,2.675,70.13,3814000,2654360,20380,413000,reported
+BOL,Bolivia (Plurinational State of),South America,,1990,61774240,61.774,57.02,108330000,61754240,20000,,reported
+BOL,Bolivia (Plurinational State of),South America,,2000,59085970,59.086,54.54,108330000,59050910,35060,,reported
+BOL,Bolivia (Plurinational State of),South America,,2010,57499750,57.5,53.08,108330000,57449620,50130,,reported
+BOL,Bolivia (Plurinational State of),South America,,2015,56687180,56.687,52.33,108330000,56630230,56950,,reported
+BOL,Bolivia (Plurinational State of),South America,,2020,55569070,55.569,51.3,108330000,55474280,94790,,reported
+BOL,Bolivia (Plurinational State of),South America,,2025,54370270,54.37,50.19,108330000,54254020,116250,,reported
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,1990,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,2000,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,2010,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,2015,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,2020,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BES,"Bonaire, Sint Eustatius and Saba",North and Central America,Caribbean,2025,4210,0.004,13.07,32200,4210,0,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,1990,2210000,2.21,43.16,5120000,,,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,2000,2111650,2.112,41.24,5120000,,,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,2010,2102660,2.103,41.07,5120000,,,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,2015,2160500,2.16,42.2,5120000,2041190,119310,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,2020,2156880,2.157,42.13,5120000,2043770,113130,,FAO estimate
+BIH,Bosnia and Herzegovina,Europe,,2025,2162080,2.162,42.23,5120000,2049480,112610,,FAO estimate
+BWA,Botswana,Africa,Eastern and Southern Africa,1990,15727900,15.728,27.75,56673000,15727900,0,,reported
+BWA,Botswana,Africa,Eastern and Southern Africa,2000,15727900,15.728,27.75,56673000,15727900,0,,reported
+BWA,Botswana,Africa,Eastern and Southern Africa,2010,15727900,15.728,27.75,56673000,15727900,0,,reported
+BWA,Botswana,Africa,Eastern and Southern Africa,2015,15727900,15.728,27.75,56673000,15727900,0,,reported
+BWA,Botswana,Africa,Eastern and Southern Africa,2020,15730200,15.73,27.76,56673000,15730200,0,,reported
+BWA,Botswana,Africa,Eastern and Southern Africa,2025,15730200,15.73,27.76,56673000,15730200,0,,reported
+BRA,Brazil,South America,,1990,618443260,618.443,73.99,835814000,614885160,3558090,262106500,reported
+BRA,Brazil,South America,,2000,560720370,560.72,67.09,835814000,557068170,3652200,250757230,reported
+BRA,Brazil,South America,,2010,525087440,525.087,62.82,835814000,517759140,7328300,236613250,reported
+BRA,Brazil,South America,,2015,515508930,515.509,61.68,835814000,505570980,9937940,233453850,reported
+BRA,Brazil,South America,,2020,502366880,502.367,60.11,835814000,492741150,9625730,228319470,reported
+BRA,Brazil,South America,,2025,486086640,486.087,58.16,835814000,476873120,9213500,224501740,reported
+VGB,British Virgin Islands,North and Central America,Caribbean,1990,10000,0.01,66.67,15000,9990,0,30,FAO estimate
+VGB,British Virgin Islands,North and Central America,Caribbean,2000,9990,0.01,66.6,15000,9990,0,30,FAO estimate
+VGB,British Virgin Islands,North and Central America,Caribbean,2010,9980,0.01,66.53,15000,9970,0,30,FAO estimate
+VGB,British Virgin Islands,North and Central America,Caribbean,2015,9970,0.01,66.47,15000,9960,0,30,FAO estimate
+VGB,British Virgin Islands,North and Central America,Caribbean,2020,9970,0.01,66.47,15000,9960,0,30,FAO estimate
+VGB,British Virgin Islands,North and Central America,Caribbean,2025,9970,0.01,66.47,15000,9960,0,30,FAO estimate
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,1990,413000,0.413,78.37,527000,412000,670,313000,reported
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,2000,397000,0.397,75.33,527000,396000,1310,288000,reported
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,2010,380000,0.38,72.11,527000,376290,3710,263000,reported
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,2015,380000,0.38,72.11,527000,374910,5090,263000,reported
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,2020,380000,0.38,72.11,527000,374470,5530,263000,reported
+BRN,Brunei Darussalam,Asia,South and Southeast Asia,2025,380000,0.38,72.11,527000,374200,5800,263000,reported
+BGR,Bulgaria,Europe,,1990,3327000,3.327,30.07,11063000,2295000,1032000,157000,reported
+BGR,Bulgaria,Europe,,2000,3375000,3.375,30.51,11063000,2442000,933000,270000,reported
+BGR,Bulgaria,Europe,,2010,3737000,3.737,34.42,10856000,2920000,817000,597000,reported
+BGR,Bulgaria,Europe,,2015,3833000,3.833,35.31,10856000,3009000,824000,704000,reported
+BGR,Bulgaria,Europe,,2020,3896000,3.896,35.89,10856000,3117000,779000,596000,reported
+BGR,Bulgaria,Europe,,2025,3959000,3.959,36.47,10856000,3225000,734000,596000,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,1990,8299110,8.299,30.33,27360000,8288390,10720,0,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,2000,6377970,6.378,23.31,27360000,6366360,11610,0,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,2010,5034870,5.035,18.4,27360000,5026000,8870,0,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,2015,4435570,4.436,16.21,27360000,4428530,7050,0,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,2020,3836270,3.836,14.02,27360000,3831080,5250,0,reported
+BFA,Burkina Faso,Africa,Western and Central Africa,2025,3236970,3.237,11.83,27360000,3233630,3450,0,reported
+BDI,Burundi,Africa,Western and Central Africa,1990,276480,0.276,10.77,2568000,115100,161380,92080,reported
+BDI,Burundi,Africa,Western and Central Africa,2000,193940,0.194,7.55,2568000,80970,112970,64780,reported
+BDI,Burundi,Africa,Western and Central Africa,2010,193940,0.194,7.55,2568000,80970,112970,64780,reported
+BDI,Burundi,Africa,Western and Central Africa,2015,279640,0.28,10.89,2568000,166670,112970,64780,reported
+BDI,Burundi,Africa,Western and Central Africa,2020,279640,0.28,10.89,2568000,166670,112970,64780,reported
+BDI,Burundi,Africa,Western and Central Africa,2025,279640,0.28,10.89,2568000,166670,112970,64780,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,1990,33500,0.034,8.31,403000,13680,19820,0,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,2000,37900,0.038,9.4,403000,13680,24220,0,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,2010,42300,0.042,10.5,403000,13680,28620,0,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,2015,44860,0.045,11.13,403000,13680,31180,0,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,2020,47960,0.048,11.9,403000,13680,34280,0,reported
+CPV,Cabo Verde,Africa,Western and Central Africa,2025,51060,0.051,12.67,403000,13680,37380,0,reported
+KHM,Cambodia,Asia,South and Southeast Asia,1990,11004790,11.005,62.34,17652000,10937500,67290,835090,reported
+KHM,Cambodia,Asia,South and Southeast Asia,2000,10781000,10.781,61.08,17652000,10681090,99910,492040,reported
+KHM,Cambodia,Asia,South and Southeast Asia,2010,10589230,10.589,59.99,17652000,10434700,154530,322140,reported
+KHM,Cambodia,Asia,South and Southeast Asia,2015,8846820,8.847,50.12,17652000,8302550,544270,322170,reported
+KHM,Cambodia,Asia,South and Southeast Asia,2020,7876840,7.877,44.62,17652000,7316220,560620,322170,reported
+KHM,Cambodia,Asia,South and Southeast Asia,2025,6333170,6.333,35.88,17652000,5736720,596450,322170,reported
+CMR,Cameroon,Africa,Western and Central Africa,1990,22500000,22.5,47.6,47271000,22481900,18100,4204120,reported
+CMR,Cameroon,Africa,Western and Central Africa,2000,21597490,21.597,45.69,47271000,21576390,21100,4034780,reported
+CMR,Cameroon,Africa,Western and Central Africa,2010,20900480,20.9,44.21,47271000,20859380,41100,3900700,reported
+CMR,Cameroon,Africa,Western and Central Africa,2015,20620480,20.62,43.62,47271000,20569380,51100,3846470,reported
+CMR,Cameroon,Africa,Western and Central Africa,2020,19728000,19.728,41.73,47271000,19606900,121100,3666490,reported
+CMR,Cameroon,Africa,Western and Central Africa,2025,19143220,19.143,40.5,47271000,19022120,121100,3557140,reported
+CAN,Canada,North and Central America,North America,1990,360777290,360.777,40.24,896559000,356155890,4621400,222708090,reported
+CAN,Canada,North and Central America,North America,2000,360305020,360.305,40.19,896559000,350909150,9395870,222708090,reported
+CAN,Canada,North and Central America,North America,2010,365431100,365.431,40.76,896559000,351289820,14141280,209536250,reported
+CAN,Canada,North and Central America,North America,2015,367994140,367.994,41.05,896559000,351728760,16265380,202950330,reported
+CAN,Canada,North and Central America,North America,2020,368867930,368.868,41.14,896559000,350425570,18442360,200315960,reported
+CAN,Canada,North and Central America,North America,2025,368818850,368.819,41.14,896559000,348111240,20707610,200315960,reported
+CYM,Cayman Islands,North and Central America,Caribbean,1990,13130,0.013,54.71,24000,13130,0,,FAO estimate
+CYM,Cayman Islands,North and Central America,Caribbean,2000,12930,0.013,53.87,24000,12930,0,,FAO estimate
+CYM,Cayman Islands,North and Central America,Caribbean,2010,12720,0.013,53,24000,12720,0,,FAO estimate
+CYM,Cayman Islands,North and Central America,Caribbean,2015,12720,0.013,53,24000,12720,0,,FAO estimate
+CYM,Cayman Islands,North and Central America,Caribbean,2020,12720,0.013,53,24000,12720,0,,FAO estimate
+CYM,Cayman Islands,North and Central America,Caribbean,2025,12720,0.013,53,24000,12720,0,,FAO estimate
+CAF,Central African Republic,Africa,Western and Central Africa,1990,46434910,46.435,74.54,62298000,46432910,2000,3900200,reported
+CAF,Central African Republic,Africa,Western and Central Africa,2000,46084990,46.085,73.98,62298000,46082990,2000,3900200,reported
+CAF,Central African Republic,Africa,Western and Central Africa,2010,45735070,45.735,73.41,62298000,45733070,2000,3899430,reported
+CAF,Central African Republic,Africa,Western and Central Africa,2015,45560110,45.56,73.13,62298000,45558110,2000,3898920,reported
+CAF,Central African Republic,Africa,Western and Central Africa,2020,45327490,45.327,72.76,62298000,45323860,4080,3898310,reported
+CAF,Central African Republic,Africa,Western and Central Africa,2025,45094870,45.095,72.39,62298000,45090900,3970,3898410,reported
+TCD,Chad,Africa,Western and Central Africa,1990,6730080,6.73,5.34,125920000,6719000,10800,1735280,reported
+TCD,Chad,Africa,Western and Central Africa,2000,6352740,6.353,5.05,125920000,6339800,13800,1735280,reported
+TCD,Chad,Africa,Western and Central Africa,2010,5530040,5.53,4.39,125920000,5513100,16800,1733750,reported
+TCD,Chad,Africa,Western and Central Africa,2015,4890460,4.89,3.88,125920000,4872440,18300,1733750,reported
+TCD,Chad,Africa,Western and Central Africa,2020,4250890,4.251,3.38,125920000,4231090,19800,1733750,reported
+TCD,Chad,Africa,Western and Central Africa,2025,3611320,3.611,2.87,125920000,3590320,21000,1733750,reported
+CHL,Chile,South America,,1990,16810950,16.811,22.61,74353200,15283430,1527520,9034440,reported
+CHL,Chile,South America,,2000,17424590,17.425,23.43,74353200,15194620,2229960,8996690,reported
+CHL,Chile,South America,,2010,18038220,18.038,24.26,74353200,15105810,2932400,8958940,reported
+CHL,Chile,South America,,2015,18217090,18.217,24.5,74353200,15069080,3148010,8944190,reported
+CHL,Chile,South America,,2020,18186320,18.186,24.46,74353200,15019820,3166490,8933920,reported
+CHL,Chile,South America,,2025,18161900,18.162,24.43,74353200,15007610,3154430,8928220,reported
+CHN,China,Asia,East Asia,1990,157140590,157.141,16.67,942467000,112988600,44152000,11646000,reported
+CHN,China,Asia,East Asia,2000,177000550,177.001,18.78,942470000,122170290,54831000,11453000,reported
+CHN,China,Asia,East Asia,2010,200610380,200.61,21.29,942470070,127286230,73324000,11453000,reported
+CHN,China,Asia,East Asia,2015,210294250,210.294,22.31,942470140,131284060,79010000,11953000,reported
+CHN,China,Asia,East Asia,2020,219098000,219.098,23.25,942470290,131050000,88048000,12453000,reported
+CHN,China,Asia,East Asia,2025,227153000,227.153,24.1,942470290,134550000,92603000,12953000,reported
+COL,Colombia,South America,,1990,65102800,65.103,58.68,110950000,65005800,97000,,reported
+COL,Colombia,South America,,2000,62570340,62.57,56.4,110950000,62404640,165700,,reported
+COL,Colombia,South America,,2010,61431740,61.432,55.37,110950000,61018070,413670,,reported
+COL,Colombia,South America,,2015,60963760,60.964,54.95,110950000,60502200,461560,,reported
+COL,Colombia,South America,,2020,60123280,60.123,54.19,110950000,59582850,540430,,reported
+COL,Colombia,South America,,2025,59456860,59.457,53.59,110950000,58915730,541120,,reported
+COM,Comoros,Africa,Eastern and Southern Africa,1990,47160,0.047,25.34,186100,44750,2410,0,reported
+COM,Comoros,Africa,Eastern and Southern Africa,2000,42780,0.043,22.99,186100,40370,2410,0,reported
+COM,Comoros,Africa,Eastern and Southern Africa,2010,37300,0.037,20.04,186100,35990,1310,0,reported
+COM,Comoros,Africa,Eastern and Southern Africa,2015,34560,0.035,18.57,186100,33800,760,0,reported
+COM,Comoros,Africa,Eastern and Southern Africa,2020,32870,0.033,17.66,186100,31610,1260,0,reported
+COM,Comoros,Africa,Eastern and Southern Africa,2025,33370,0.033,17.93,186100,31610,1760,0,reported
+COG,Congo,Africa,Western and Central Africa,1990,22255000,22.255,65.17,34150000,22195900,59100,12930680,reported
+COG,Congo,Africa,Western and Central Africa,2000,22135000,22.135,64.82,34150000,22075900,59100,12930680,reported
+COG,Congo,Africa,Western and Central Africa,2010,22015000,22.015,64.47,34150000,21955900,59100,12930680,reported
+COG,Congo,Africa,Western and Central Africa,2015,21913300,21.913,64.17,34150000,21854200,59100,12930680,reported
+COG,Congo,Africa,Western and Central Africa,2020,21783800,21.784,63.79,34150000,21724700,59100,12930680,reported
+COG,Congo,Africa,Western and Central Africa,2025,21853800,21.854,63.99,34150000,21719700,134100,12930680,reported
+COK,Cook Islands,Oceania,,1990,14910,0.015,62.13,24000,14400,510,14400,reported
+COK,Cook Islands,Oceania,,2000,15570,0.016,64.88,24000,14400,1110,14400,reported
+COK,Cook Islands,Oceania,,2010,15590,0.016,64.96,24000,14400,1170,14400,reported
+COK,Cook Islands,Oceania,,2015,15590,0.016,64.96,24000,14400,1190,14400,reported
+COK,Cook Islands,Oceania,,2020,15590,0.016,64.96,24000,14400,1190,14400,reported
+COK,Cook Islands,Oceania,,2025,15590,0.016,64.96,24000,14400,1190,14400,reported
+CRI,Costa Rica,North and Central America,Central America,1990,2758740,2.759,54.03,5106000,2742490,16250,,reported
+CRI,Costa Rica,North and Central America,Central America,2000,2849050,2.849,55.8,5106000,2743900,105160,,reported
+CRI,Costa Rica,North and Central America,Central America,2010,2880750,2.881,56.42,5106000,2781360,99390,,reported
+CRI,Costa Rica,North and Central America,Central America,2015,2954460,2.954,57.86,5106000,2890620,63840,,reported
+CRI,Costa Rica,North and Central America,Central America,2020,2972050,2.972,58.21,5106000,2912320,59730,,reported
+CRI,Costa Rica,North and Central America,Central America,2025,2989640,2.99,58.55,5106000,2944720,44920,,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,1990,8297100,8.297,26.09,31800000,8211930,85170,407360,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,2000,6162620,6.163,19.38,31800000,6009170,153450,407360,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,2010,4997810,4.998,15.72,31800000,4611580,386230,407360,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,2015,4448520,4.449,13.99,31800000,3912780,535730,407360,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,2020,4178240,4.178,13.14,31800000,3332530,845710,407360,reported
+CIV,Côte d'Ivoire,Africa,Western and Central Africa,2025,3774130,3.774,11.87,31800000,2870830,903320,407360,reported
+HRV,Croatia,Europe,,1990,1850000,1.85,33.09,5591000,1757690,92310,6730,reported
+HRV,Croatia,Europe,,2000,1885000,1.885,33.71,5591200,1803400,81600,6730,reported
+HRV,Croatia,Europe,,2010,1920000,1.92,34.31,5596400,1845160,74840,6730,reported
+HRV,Croatia,Europe,,2015,1922000,1.922,34.34,5596400,1847160,74840,6730,reported
+HRV,Croatia,Europe,,2020,1939600,1.94,34.66,5596000,1864920,74680,6730,reported
+HRV,Croatia,Europe,,2025,1946200,1.946,34.78,5596000,1872080,74120,6730,reported
+CUB,Cuba,North and Central America,Caribbean,1990,2312000,2.312,21.53,10740000,1922170,389830,0,reported
+CUB,Cuba,North and Central America,Caribbean,2000,2699000,2.699,25.13,10740000,2319950,379080,0,reported
+CUB,Cuba,North and Central America,Caribbean,2010,3209350,3.209,30.15,10644000,2665950,543400,0,reported
+CUB,Cuba,North and Central America,Caribbean,2015,3519000,3.519,33.8,10410000,2847030,671970,0,reported
+CUB,Cuba,North and Central America,Caribbean,2020,3611430,3.611,34.79,10380000,2961370,650070,0,reported
+CUB,Cuba,North and Central America,Caribbean,2025,3622380,3.622,34.9,10380000,2962990,659390,0,reported
+CUW,Curaçao,North and Central America,Caribbean,1990,70,0,0.16,44400,70,0,,FAO estimate
+CUW,Curaçao,North and Central America,Caribbean,2000,70,0,0.16,44400,70,0,,FAO estimate
+CUW,Curaçao,North and Central America,Caribbean,2010,70,0,0.16,44400,70,0,,FAO estimate
+CUW,Curaçao,North and Central America,Caribbean,2015,70,0,0.16,44400,70,0,,FAO estimate
+CUW,Curaçao,North and Central America,Caribbean,2020,70,0,0.16,44400,70,0,,FAO estimate
+CUW,Curaçao,North and Central America,Caribbean,2025,70,0,0.16,44400,70,0,,FAO estimate
+CYP,Cyprus,Asia,Western and Central Asia,1990,161110,0.161,17.44,924000,136770,24340,,reported
+CYP,Cyprus,Asia,Western and Central Asia,2000,171610,0.172,18.57,924000,144050,27560,,reported
+CYP,Cyprus,Asia,Western and Central Asia,2010,172840,0.173,18.71,924000,142170,30690,,reported
+CYP,Cyprus,Asia,Western and Central Asia,2015,172710,0.173,18.69,924000,141560,31150,,reported
+CYP,Cyprus,Asia,Western and Central Asia,2020,172540,0.173,18.67,924000,139670,32870,,reported
+CYP,Cyprus,Asia,Western and Central Asia,2025,171700,0.172,18.58,924000,138830,32870,,reported
+CZE,Czechia,Europe,,1990,2839480,2.839,36.75,7727000,375100,2464380,30650,reported
+CZE,Czechia,Europe,,2000,2865280,2.865,37.08,7727000,378500,2486770,30930,reported
+CZE,Czechia,Europe,,2010,2880010,2.88,37.29,7723000,380450,2499560,31090,reported
+CZE,Czechia,Europe,,2015,2892910,2.893,37.47,7721000,382150,2510760,31230,reported
+CZE,Czechia,Europe,,2020,2923160,2.923,37.87,7719850,459440,2463730,18970,reported
+CZE,Czechia,Europe,,2025,2968360,2.968,38.45,7719850,466540,2501820,19260,reported
+PRK,Democratic People's Republic of Korea,Asia,East Asia,1990,7455430,7.455,61.92,12041000,6325430,1130000,,FAO estimate
+PRK,Democratic People's Republic of Korea,Asia,East Asia,2000,7455430,7.455,61.92,12041000,6192100,1263330,,FAO estimate
+PRK,Democratic People's Republic of Korea,Asia,East Asia,2010,7557610,7.558,62.77,12041000,6160940,1396670,,FAO estimate
+PRK,Democratic People's Republic of Korea,Asia,East Asia,2015,7614380,7.614,63.24,12041000,6151050,1463330,,FAO estimate
+PRK,Democratic People's Republic of Korea,Asia,East Asia,2020,7671150,7.671,63.71,12041000,6141150,1530000,,FAO estimate
+PRK,Democratic People's Republic of Korea,Asia,East Asia,2025,7727930,7.728,64.18,12041000,6131260,1596670,,FAO estimate
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,1990,160540180,160.54,70.81,226705000,160433160,107020,115588930,reported
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,2000,153790310,153.79,67.84,226705000,153694400,96100,110729160,reported
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,2010,147040440,147.04,64.86,226705000,146947450,92990,105869120,reported
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,2015,142017960,142.018,62.64,226705000,141915730,102230,102252930,reported
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,2020,140603510,140.604,62.02,226705000,140484150,119360,101234530,reported
+COD,Democratic Republic of the Congo,Africa,Western and Central Africa,2025,139189050,139.189,61.4,226705000,139058130,130920,100216120,reported
+DNK,Denmark,Europe,,1990,531440,0.531,13.29,4000000,,,,reported
+DNK,Denmark,Europe,,2000,571600,0.572,14.29,4000000,,,,reported
+DNK,Denmark,Europe,,2010,586340,0.586,14.66,4000000,146820,439520,23800,reported
+DNK,Denmark,Europe,,2015,624260,0.624,15.61,4000000,173980,450280,16090,reported
+DNK,Denmark,Europe,,2020,632710,0.633,15.82,4000000,205250,427460,14470,reported
+DNK,Denmark,Europe,,2025,642560,0.643,16.06,4000000,212300,430250,10530,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,1990,5600,0.006,0.24,2318000,5600,0,900,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,2000,5600,0.006,0.24,2318000,5600,0,900,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,2010,5600,0.006,0.24,2318000,5600,0,900,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,2015,5650,0.006,0.24,2318000,5600,60,900,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,2020,5880,0.006,0.25,2318000,5600,280,900,reported
+DJI,Djibouti,Africa,Eastern and Southern Africa,2025,5930,0.006,0.26,2318000,5600,310,900,reported
+DMA,Dominica,North and Central America,Caribbean,1990,58830,0.059,78.44,75000,58830,0,28270,reported
+DMA,Dominica,North and Central America,Caribbean,2000,58550,0.059,78.07,75000,58550,0,28270,reported
+DMA,Dominica,North and Central America,Caribbean,2010,58360,0.058,77.81,75000,58360,0,28220,reported
+DMA,Dominica,North and Central America,Caribbean,2015,57800,0.058,77.07,75000,57800,0,28130,reported
+DMA,Dominica,North and Central America,Caribbean,2020,57570,0.058,76.76,75000,57570,0,28130,reported
+DMA,Dominica,North and Central America,Caribbean,2025,57350,0.057,76.47,75000,57350,0,28130,reported
+DOM,Dominican Republic,North and Central America,Caribbean,1990,2132150,2.132,44.13,4831000,2111140,21010,455080,reported
+DOM,Dominican Republic,North and Central America,Caribbean,2000,2165800,2.166,44.83,4831000,2122750,43050,409080,reported
+DOM,Dominican Republic,North and Central America,Caribbean,2010,2186280,2.186,45.26,4831000,2075980,110300,363080,reported
+DOM,Dominican Republic,North and Central America,Caribbean,2015,2214830,2.215,45.85,4831000,2064670,150160,340080,reported
+DOM,Dominican Republic,North and Central America,Caribbean,2020,2224350,2.224,46.04,4831000,2015070,209280,317080,reported
+DOM,Dominican Republic,North and Central America,Caribbean,2025,2257460,2.257,46.73,4831000,2030650,226810,294080,reported
+ECU,Ecuador,South America,,1990,14632210,14.632,58.92,24836000,14587770,44440,,reported
+ECU,Ecuador,South America,,2000,13730500,13.73,55.28,24836000,13660350,70150,,reported
+ECU,Ecuador,South America,,2010,13028370,13.028,52.46,24836000,12943550,84820,,reported
+ECU,Ecuador,South America,,2015,12819200,12.819,51.62,24836000,12692300,126900,,reported
+ECU,Ecuador,South America,,2020,12461090,12.461,50.17,24836000,12340170,120920,,reported
+ECU,Ecuador,South America,,2025,12310320,12.31,49.57,24836000,12190170,120150,,reported
+EGY,Egypt,Africa,Northern Africa,1990,3910,0.004,0,99545000,530,3380,0,reported
+EGY,Egypt,Africa,Northern Africa,2000,3910,0.004,0,99545000,530,3380,0,reported
+EGY,Egypt,Africa,Northern Africa,2010,4080,0.004,0,99545000,700,3380,0,reported
+EGY,Egypt,Africa,Northern Africa,2015,4080,0.004,0,99545000,700,3380,0,reported
+EGY,Egypt,Africa,Northern Africa,2020,4080,0.004,0,99545000,700,3380,0,reported
+EGY,Egypt,Africa,Northern Africa,2025,4110,0.004,0,99545000,700,3410,0,reported
+SLV,El Salvador,North and Central America,Central America,1990,735510,0.736,35.5,2072000,729750,5760,,FAO estimate
+SLV,El Salvador,North and Central America,Central America,2000,705810,0.706,34.06,2072000,698770,7040,,FAO estimate
+SLV,El Salvador,North and Central America,Central America,2010,676110,0.676,32.63,2072000,667790,8320,,FAO estimate
+SLV,El Salvador,North and Central America,Central America,2015,676490,0.676,32.65,2072000,667910,8580,,FAO estimate
+SLV,El Salvador,North and Central America,Central America,2020,680660,0.681,32.85,2072000,671930,8730,,FAO estimate
+SLV,El Salvador,North and Central America,Central America,2025,684840,0.685,33.05,2072000,675960,8880,,FAO estimate
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,1990,2699150,2.699,96.23,2805000,2699150,0,2520650,reported
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,2000,2615580,2.616,93.25,2805000,2615580,0,2306360,reported
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,2010,2532580,2.533,90.29,2805000,2532010,0,2092080,reported
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,2015,2490220,2.49,88.78,2805000,2490220,0,2000750,reported
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,2020,2448420,2.448,87.29,2805000,2448420,0,1972700,reported
+GNQ,Equatorial Guinea,Africa,Western and Central Africa,2025,2406620,2.407,85.8,2805000,2406620,0,1944650,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,1990,1651310,1.651,13.65,12098260,1641300,10000,0,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,2000,1591510,1.592,13.15,12098260,1581510,10000,0,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,2010,1531720,1.532,12.65,12106510,1521710,10000,0,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,2015,1501820,1.502,12.4,12108880,1491820,10000,0,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,2020,1471920,1.472,12.16,12104080,1461940,10000,0,reported
+ERI,Eritrea,Africa,Eastern and Southern Africa,2025,1442020,1.442,11.91,12104080,1432060,10000,0,reported
+EST,Estonia,Europe,,1990,2205900,2.206,52.04,4239000,2010730,195170,39600,reported
+EST,Estonia,Europe,,2000,2238890,2.239,52.82,4239000,2040800,198090,56700,reported
+EST,Estonia,Europe,,2010,2336020,2.336,55.11,4239000,2129340,206680,59190,reported
+EST,Estonia,Europe,,2015,2421420,2.421,55.7,4347000,2212720,208700,51430,reported
+EST,Estonia,Europe,,2020,2443870,2.444,57.17,4275000,2212760,231100,53920,reported
+EST,Estonia,Europe,,2025,2466230,2.466,57.69,4275000,2196050,270180,51960,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,1990,485570,0.486,28.23,1720000,340360,145210,21570,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,2000,470570,0.471,27.36,1720000,325360,145210,21570,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,2010,455570,0.456,26.49,1720000,310360,145210,21570,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,2015,448070,0.448,26.05,1720000,302860,145210,21570,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,2020,440570,0.441,25.61,1720000,295360,145210,21570,reported
+SWZ,Eswatini,Africa,Eastern and Southern Africa,2025,433070,0.433,25.18,1720000,287860,145210,21570,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,1990,28537500,28.538,25.29,112859730,28297500,240000,,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,2000,27809400,27.809,24.64,112859730,27380200,429300,,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,2010,27081400,27.081,24,112857100,26462800,618600,,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,2015,26786200,26.786,23.74,112853940,26092000,694300,,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,2020,26766700,26.767,23.72,112857130,25901000,865700,,reported
+ETH,Ethiopia,Africa,Eastern and Southern Africa,2025,26747100,26.747,23.7,112857130,25778600,968500,,reported
+FLK,Falkland Islands (Malvinas),South America,,1990,0,0,0,1217000,0,0,0,FAO estimate
+FLK,Falkland Islands (Malvinas),South America,,2000,0,0,0,1217000,0,0,0,FAO estimate
+FLK,Falkland Islands (Malvinas),South America,,2010,0,0,0,1217000,0,0,0,FAO estimate
+FLK,Falkland Islands (Malvinas),South America,,2015,0,0,0,1217000,0,0,0,FAO estimate
+FLK,Falkland Islands (Malvinas),South America,,2020,0,0,0,1217000,0,0,0,FAO estimate
+FLK,Falkland Islands (Malvinas),South America,,2025,0,0,0,1217000,0,0,0,FAO estimate
+FRO,Faroe Islands,Europe,,1990,80,0,0.06,139600,0,80,0,reported
+FRO,Faroe Islands,Europe,,2000,80,0,0.06,139600,0,80,0,reported
+FRO,Faroe Islands,Europe,,2010,80,0,0.06,139600,0,80,0,reported
+FRO,Faroe Islands,Europe,,2015,80,0,0.06,139600,0,80,0,reported
+FRO,Faroe Islands,Europe,,2020,80,0,0.06,136600,0,80,0,reported
+FRO,Faroe Islands,Europe,,2025,80,0,0.06,136600,0,80,0,reported
+FJI,Fiji,Oceania,,1990,939690,0.94,51.43,1827000,854920,84770,0,reported
+FJI,Fiji,Oceania,,2000,1006470,1.006,55.09,1827000,880990,125480,0,reported
+FJI,Fiji,Oceania,,2010,1067110,1.067,58.41,1827000,900930,166180,0,reported
+FJI,Fiji,Oceania,,2015,1090280,1.09,59.68,1827000,903750,186530,0,reported
+FJI,Fiji,Oceania,,2020,1113440,1.113,60.94,1827000,906540,206900,0,reported
+FJI,Fiji,Oceania,,2025,1136600,1.137,62.21,1827000,909190,227410,0,reported
+FIN,Finland,Europe,,1990,21875330,21.875,71.82,30459000,17484950,4390380,,reported
+FIN,Finland,Europe,,2000,22445640,22.446,73.69,30459000,17301100,5144540,,reported
+FIN,Finland,Europe,,2010,22242000,22.242,73.19,30390000,15333630,6908370,268030,reported
+FIN,Finland,Europe,,2015,22409000,22.409,73.74,30391000,15040920,7368080,339020,reported
+FIN,Finland,Europe,,2020,22543000,22.543,74.17,30394000,14707050,7835950,233250,reported
+FIN,Finland,Europe,,2025,22565700,22.566,74.24,30394000,14674700,7891100,273540,reported
+FRA,France,Europe,,1990,14436000,14.436,26.36,54756600,12908000,1528000,,reported
+FRA,France,Europe,,2000,15288000,15.288,27.92,54756700,13702000,1586000,,reported
+FRA,France,Europe,,2010,16419000,16.419,29.99,54755700,14346000,2073000,,reported
+FRA,France,Europe,,2015,16836000,16.836,30.75,54755700,14604000,2232000,,reported
+FRA,France,Europe,,2020,17348000,17.348,31.68,54755700,15054000,2294000,,reported
+FRA,France,Europe,,2025,17795000,17.795,32.5,54755700,15439000,2356000,,reported
+GUF,French Guiana,South America,,1990,8125000,8.125,97.86,8303000,8124300,700,8021000,reported
+GUF,French Guiana,South America,,2000,8079440,8.079,97.68,8271000,8078740,700,7889000,reported
+GUF,French Guiana,South America,,2010,8036500,8.037,97.09,8277000,8035800,700,7694000,reported
+GUF,French Guiana,South America,,2015,8020000,8.02,96.85,8281000,8019300,700,7658000,reported
+GUF,French Guiana,South America,,2020,8002850,8.003,96.64,8281000,8002050,800,7640000,reported
+GUF,French Guiana,South America,,2025,7981950,7.982,96.39,8281000,7981150,800,7586730,reported
+PYF,French Polynesia,Oceania,,1990,144430,0.144,39.46,366000,140000,4430,40000,FAO estimate
+PYF,French Polynesia,Oceania,,2000,148550,0.149,42.8,347100,140000,8550,40000,FAO estimate
+PYF,French Polynesia,Oceania,,2010,149460,0.149,43.06,347100,140000,9460,40000,FAO estimate
+PYF,French Polynesia,Oceania,,2015,149460,0.149,43.06,347100,140000,9460,40000,FAO estimate
+PYF,French Polynesia,Oceania,,2020,149460,0.149,43.06,347100,140000,9460,40000,FAO estimate
+PYF,French Polynesia,Oceania,,2025,149460,0.149,43.06,347100,140000,9460,40000,FAO estimate
+GAB,Gabon,Africa,Western and Central Africa,1990,23774230,23.774,92.27,25767000,23736190,38040,,reported
+GAB,Gabon,Africa,Western and Central Africa,2000,23701620,23.702,91.98,25767000,23656590,45030,,reported
+GAB,Gabon,Africa,Western and Central Africa,2010,23683260,23.683,91.91,25767000,23625770,57490,,reported
+GAB,Gabon,Africa,Western and Central Africa,2015,23622630,23.623,91.68,25767000,23565130,57500,,reported
+GAB,Gabon,Africa,Western and Central Africa,2020,23588970,23.589,91.55,25767000,23541090,47880,,reported
+GAB,Gabon,Africa,Western and Central Africa,2025,23555310,23.555,91.42,25767000,23507390,47920,,reported
+GMB,Gambia,Africa,Western and Central Africa,1990,414730,0.415,40.98,1012000,412960,1770,13020,reported
+GMB,Gambia,Africa,Western and Central Africa,2000,357870,0.358,35.36,1012000,356100,1770,13010,reported
+GMB,Gambia,Africa,Western and Central Africa,2010,300000,0.3,29.64,1012000,298230,1770,13000,reported
+GMB,Gambia,Africa,Western and Central Africa,2015,271070,0.271,26.79,1012000,269300,1770,13000,reported
+GMB,Gambia,Africa,Western and Central Africa,2020,242140,0.242,23.93,1012000,240360,1770,13000,reported
+GMB,Gambia,Africa,Western and Central Africa,2025,209470,0.209,20.7,1012000,207720,1750,13060,reported
+GEO,Georgia,Asia,Western and Central Asia,1990,3030400,3.03,43.61,6949000,2983890,46510,683960,reported
+GEO,Georgia,Asia,Western and Central Asia,2000,3038700,3.039,43.73,6949000,2992190,46510,683960,reported
+GEO,Georgia,Asia,Western and Central Asia,2010,3100500,3.1,44.62,6949000,3053990,46510,683960,reported
+GEO,Georgia,Asia,Western and Central Asia,2015,3100500,3.1,44.62,6949000,3053990,46510,683960,reported
+GEO,Georgia,Asia,Western and Central Asia,2020,3100500,3.1,44.62,6949000,3053990,46510,683960,reported
+GEO,Georgia,Asia,Western and Central Asia,2025,3100500,3.1,44.62,6949000,3054000,46510,683960,reported
+DEU,Germany,Europe,,1990,11300000,11.3,32.37,34913000,5650000,5650000,0,reported
+DEU,Germany,Europe,,2000,11354000,11.354,32.54,34895000,5677000,5677000,0,reported
+DEU,Germany,Europe,,2010,11409000,11.409,32.73,34857000,5704500,5704500,0,reported
+DEU,Germany,Europe,,2015,11433400,11.433,32.77,34886000,5716700,5716700,0,reported
+DEU,Germany,Europe,,2020,11457400,11.457,32.79,34939000,5728700,5728700,0,reported
+DEU,Germany,Europe,,2025,11481400,11.481,32.86,34939000,5740700,5740700,0,reported
+GHA,Ghana,Africa,Western and Central Africa,1990,5806160,5.806,25.52,22754000,5756160,50000,,reported
+GHA,Ghana,Africa,Western and Central Africa,2000,6163360,6.163,27.09,22754000,6097230,66130,,reported
+GHA,Ghana,Africa,Western and Central Africa,2010,6520560,6.521,28.66,22754000,6366180,154380,,reported
+GHA,Ghana,Africa,Western and Central Africa,2015,6699160,6.699,29.44,22754000,6505200,193960,,reported
+GHA,Ghana,Africa,Western and Central Africa,2020,6877760,6.878,30.23,22753300,6604600,273160,,reported
+GHA,Ghana,Africa,Western and Central Africa,2025,7056360,7.056,31.01,22753300,6755500,300860,,reported
+GIB,Gibraltar,Europe,,1990,0,0,0,1000,0,0,0,FAO estimate
+GIB,Gibraltar,Europe,,2000,0,0,0,1000,0,0,0,FAO estimate
+GIB,Gibraltar,Europe,,2010,0,0,0,1000,0,0,0,FAO estimate
+GIB,Gibraltar,Europe,,2015,0,0,0,1000,0,0,0,FAO estimate
+GIB,Gibraltar,Europe,,2020,0,0,0,1000,0,0,0,FAO estimate
+GIB,Gibraltar,Europe,,2025,0,0,0,1000,0,0,0,FAO estimate
+GRC,Greece,Europe,,1990,3708900,3.709,28.77,12890000,3576420,132480,,FAO estimate
+GRC,Greece,Europe,,2000,3708900,3.709,28.77,12890000,3576420,132480,,FAO estimate
+GRC,Greece,Europe,,2010,3720800,3.721,28.87,12890000,3587890,132910,,FAO estimate
+GRC,Greece,Europe,,2015,4098000,4.098,31.79,12890000,3951620,146380,,FAO estimate
+GRC,Greece,Europe,,2020,4762800,4.763,36.95,12890000,4592670,170130,,FAO estimate
+GRC,Greece,Europe,,2025,4762800,4.763,36.95,12890000,4592670,170130,,FAO estimate
+GRL,Greenland,North and Central America,North America,1990,220,0,0,41045000,0,220,0,FAO estimate
+GRL,Greenland,North and Central America,North America,2000,220,0,0,41045000,0,220,0,FAO estimate
+GRL,Greenland,North and Central America,North America,2010,220,0,0,41045000,0,220,0,FAO estimate
+GRL,Greenland,North and Central America,North America,2015,220,0,0,41045000,0,220,0,FAO estimate
+GRL,Greenland,North and Central America,North America,2020,220,0,0,41045000,0,220,0,FAO estimate
+GRL,Greenland,North and Central America,North America,2025,220,0,0,41045000,0,220,0,FAO estimate
+GRD,Grenada,North and Central America,Caribbean,1990,17700,0.018,52.06,34000,17490,210,2320,reported
+GRD,Grenada,North and Central America,Caribbean,2000,17700,0.018,52.06,34000,17490,210,2320,reported
+GRD,Grenada,North and Central America,Caribbean,2010,17700,0.018,52.06,34000,17490,210,2320,reported
+GRD,Grenada,North and Central America,Caribbean,2015,17700,0.018,52.06,34000,17490,210,2320,reported
+GRD,Grenada,North and Central America,Caribbean,2020,17700,0.018,52.06,34000,17490,210,2320,reported
+GRD,Grenada,North and Central America,Caribbean,2025,17700,0.018,52.06,34000,17490,210,2320,reported
+GLP,Guadeloupe,North and Central America,Caribbean,1990,73170,0.073,43.3,169000,72670,500,7110,reported
+GLP,Guadeloupe,North and Central America,Caribbean,2000,72270,0.072,42.76,169000,71770,500,7110,reported
+GLP,Guadeloupe,North and Central America,Caribbean,2010,71550,0.072,42.34,169000,71050,500,7110,reported
+GLP,Guadeloupe,North and Central America,Caribbean,2015,72900,0.073,45,162000,72400,500,7110,reported
+GLP,Guadeloupe,North and Central America,Caribbean,2020,74250,0.074,45.83,162000,73750,500,6900,reported
+GLP,Guadeloupe,North and Central America,Caribbean,2025,75600,0.076,46.67,162000,75100,500,6900,reported
+GUM,Guam,Oceania,,1990,24000,0.024,44.44,54000,24000,0,0,reported
+GUM,Guam,Oceania,,2000,24000,0.024,44.44,54000,24000,0,0,reported
+GUM,Guam,Oceania,,2010,24000,0.024,44.44,54000,24000,0,0,reported
+GUM,Guam,Oceania,,2015,28270,0.028,52.35,54000,28270,0,0,reported
+GUM,Guam,Oceania,,2020,28270,0.028,52.35,54000,28270,0,0,reported
+GUM,Guam,Oceania,,2025,28270,0.028,52.35,54000,28270,0,0,reported
+GTM,Guatemala,North and Central America,Central America,1990,4852410,4.852,45.28,10716000,4828410,24000,,reported
+GTM,Guatemala,North and Central America,Central America,2000,4226660,4.227,39.44,10716000,4189660,37000,,reported
+GTM,Guatemala,North and Central America,Central America,2010,3755850,3.756,35.05,10716000,3644170,111680,,reported
+GTM,Guatemala,North and Central America,Central America,2015,3671230,3.671,34.26,10716000,3539430,131800,,reported
+GTM,Guatemala,North and Central America,Central America,2020,3601600,3.602,33.61,10716000,3421520,180080,,reported
+GTM,Guatemala,North and Central America,Central America,2025,3535650,3.536,32.99,10716000,3227420,308230,,reported
+GGY,Guernsey,Europe,,1990,220,0,2.82,7800,130,90,0,FAO estimate
+GGY,Guernsey,Europe,,2000,220,0,2.82,7800,130,90,0,FAO estimate
+GGY,Guernsey,Europe,,2010,370,0,4.74,7800,200,170,0,FAO estimate
+GGY,Guernsey,Europe,,2015,420,0,5.38,7800,200,220,0,FAO estimate
+GGY,Guernsey,Europe,,2020,470,0,6.03,7800,200,270,0,FAO estimate
+GGY,Guernsey,Europe,,2025,470,0,6.03,7800,200,270,0,FAO estimate
+GIN,Guinea,Africa,Western and Central Africa,1990,7202210,7.202,29.31,24572000,7157950,44260,659960,reported
+GIN,Guinea,Africa,Western and Central Africa,2000,6532240,6.532,26.58,24572000,6466880,65360,659960,reported
+GIN,Guinea,Africa,Western and Central Africa,2010,5862270,5.862,23.86,24572000,5775810,86460,659960,reported
+GIN,Guinea,Africa,Western and Central Africa,2015,5527280,5.527,22.49,24572000,5430270,97010,659960,reported
+GIN,Guinea,Africa,Western and Central Africa,2020,5192300,5.192,21.13,24572000,5085850,106450,659960,reported
+GIN,Guinea,Africa,Western and Central Africa,2025,4857310,4.857,19.77,24572000,4745860,111450,659960,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,1990,2257390,2.257,80.28,2812000,2257170,220,128360,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,2000,2207120,2.207,78.49,2812000,2207120,370,91870,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,2010,2163160,2.163,76.93,2812000,2163160,370,65780,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,2015,2141970,2.142,76.17,2812000,2141970,370,65780,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,2020,2120780,2.121,75.42,2812000,2120780,370,65780,reported
+GNB,Guinea-Bissau,Africa,Western and Central Africa,2025,2099590,2.1,74.67,2812000,2099590,370,65780,reported
+GUY,Guyana,South America,,1990,18602150,18.602,94.5,19685000,18602150,0,9477000,reported
+GUY,Guyana,South America,,2000,18564220,18.564,94.31,19685000,18564220,0,9477000,reported
+GUY,Guyana,South America,,2010,18519810,18.52,94.08,19685000,18519810,0,9477000,reported
+GUY,Guyana,South America,,2015,18461360,18.461,93.78,19685000,18461360,0,9477000,reported
+GUY,Guyana,South America,,2020,18415340,18.415,93.55,19685000,18415340,0,9477000,reported
+GUY,Guyana,South America,,2025,18377190,18.377,93.36,19685000,18377190,0,9477000,reported
+HTI,Haiti,North and Central America,Caribbean,1990,369200,0.369,13.4,2756000,369200,0,,reported
+HTI,Haiti,North and Central America,Caribbean,2000,384200,0.384,13.94,2756000,384200,0,,reported
+HTI,Haiti,North and Central America,Caribbean,2010,380200,0.38,13.8,2756000,380200,0,,reported
+HTI,Haiti,North and Central America,Caribbean,2015,364300,0.364,13.22,2756000,364300,0,,reported
+HTI,Haiti,North and Central America,Caribbean,2020,365100,0.365,13.25,2756000,365100,0,,reported
+HTI,Haiti,North and Central America,Caribbean,2025,372100,0.372,13.5,2756000,372100,0,,reported
+VAT,Holy See,Europe,,1990,0,0,0,40,0,0,0,FAO estimate
+VAT,Holy See,Europe,,2000,0,0,0,40,0,0,0,FAO estimate
+VAT,Holy See,Europe,,2010,0,0,0,40,0,0,0,FAO estimate
+VAT,Holy See,Europe,,2015,0,0,0,40,0,0,0,FAO estimate
+VAT,Holy See,Europe,,2020,0,0,0,40,0,0,0,FAO estimate
+VAT,Holy See,Europe,,2025,0,0,0,40,0,0,0,FAO estimate
+HND,Honduras,North and Central America,Central America,1990,7644210,7.644,68.32,11189000,7644210,0,,reported
+HND,Honduras,North and Central America,Central America,2000,7129470,7.129,63.72,11189000,7129470,0,,reported
+HND,Honduras,North and Central America,Central America,2010,6744690,6.745,60.28,11189000,6742500,2190,,reported
+HND,Honduras,North and Central America,Central America,2015,6527000,6.527,58.33,11189000,6511710,15410,,reported
+HND,Honduras,North and Central America,Central America,2020,6112430,6.112,54.63,11189000,6086660,25770,,reported
+HND,Honduras,North and Central America,Central America,2025,5861330,5.861,52.38,11189000,5825520,35800,,reported
+HUN,Hungary,Europe,,1990,1813900,1.814,20.18,8987000,,,,reported
+HUN,Hungary,Europe,,2000,1921170,1.921,21.44,8962000,,,,reported
+HUN,Hungary,Europe,,2010,2046390,2.046,22.6,9053000,1252600,793790,0,reported
+HUN,Hungary,Europe,,2015,2060820,2.061,22.58,9126000,1268020,792800,0,reported
+HUN,Hungary,Europe,,2020,2057000,2.057,22.54,9126000,1276160,780840,0,reported
+HUN,Hungary,Europe,,2025,2087370,2.087,22.87,9126000,1295680,791690,0,reported
+ISL,Iceland,Europe,,1990,17930,0.018,0.18,10025000,10510,7420,,reported
+ISL,Iceland,Europe,,2000,32220,0.032,0.32,10025000,10940,21280,,reported
+ISL,Iceland,Europe,,2010,48740,0.049,0.49,10025000,11370,37370,,reported
+ISL,Iceland,Europe,,2015,53230,0.053,0.53,10025000,11580,41650,,reported
+ISL,Iceland,Europe,,2020,56660,0.057,0.56,10083000,11790,44870,,reported
+ISL,Iceland,Europe,,2025,61480,0.061,0.61,10083000,12010,49470,,reported
+IND,India,Asia,South and Southeast Asia,1990,63938000,63.938,21.5,297319000,53274570,10663430,11230280,reported
+IND,India,Asia,South and Southeast Asia,2000,67591000,67.591,22.73,297319000,56302170,11288830,11868500,reported
+IND,India,Asia,South and Southeast Asia,2010,69496000,69.496,23.37,297319000,57785460,11710540,12181170,reported
+IND,India,Asia,South and Southeast Asia,2015,70828000,70.828,23.82,297319000,58883400,11944600,12412620,reported
+IND,India,Asia,South and Southeast Asia,2020,72309000,72.309,24.32,297319000,59044020,13264480,11858850,reported
+IND,India,Asia,South and Southeast Asia,2025,72739000,72.739,24.46,297319000,59267380,13471620,11903710,reported
+IDN,Indonesia,Asia,South and Southeast Asia,1990,116334500,116.335,61.96,187751900,113166400,3168100,59744600,reported
+IDN,Indonesia,Asia,South and Southeast Asia,2000,91958600,91.959,48.98,187751900,88636300,3322300,49453400,reported
+IDN,Indonesia,Asia,South and Southeast Asia,2010,96305200,96.305,51.29,187751900,91845650,4459550,45753600,reported
+IDN,Indonesia,Asia,South and Southeast Asia,2015,95027900,95.028,50.61,187751900,90359500,4668400,45168400,reported
+IDN,Indonesia,Asia,South and Southeast Asia,2020,95561900,95.562,50.9,187751900,90112200,5449700,46996300,reported
+IDN,Indonesia,Asia,South and Southeast Asia,2025,95969300,95.969,51.11,187751900,90484800,5484500,46647500,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,1990,10751000,10.751,6.6,162876000,9192110,1558890,194870,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,2000,10751000,10.751,6.6,162876000,9192110,1558890,194870,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,2010,10751000,10.751,6.6,162876000,9192110,1558890,194870,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,2015,10751000,10.751,6.6,162876000,9192110,1558890,194870,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,2020,10751000,10.751,6.63,162250000,9192110,1558900,194870,reported
+IRN,Iran (Islamic Republic of),Asia,Western and Central Asia,2025,10751000,10.751,6.63,162250000,9192110,1558890,194870,reported
+IRQ,Iraq,Asia,Western and Central Asia,1990,803500,0.803,1.84,43737000,789000,14500,386900,reported
+IRQ,Iraq,Asia,Western and Central Asia,2000,817620,0.818,1.87,43737000,800800,16300,375800,reported
+IRQ,Iraq,Asia,Western and Central Asia,2010,804300,0.804,1.85,43432000,789000,15300,363020,reported
+IRQ,Iraq,Asia,Western and Central Asia,2015,758610,0.759,1.75,43412800,742860,15750,355260,reported
+IRQ,Iraq,Asia,Western and Central Asia,2020,725570,0.726,1.67,43412800,710550,15020,333980,reported
+IRQ,Iraq,Asia,Western and Central Asia,2025,692550,0.693,1.6,43412800,675300,17250,308360,reported
+IRL,Ireland,Europe,,1990,461640,0.462,6.7,6889000,81390,380250,0,reported
+IRL,Ireland,Europe,,2000,630360,0.63,9.15,6889000,81440,548920,0,reported
+IRL,Ireland,Europe,,2010,720380,0.72,10.46,6889000,80800,639580,0,reported
+IRL,Ireland,Europe,,2015,754670,0.755,10.95,6889000,96870,657800,0,reported
+IRL,Ireland,Europe,,2020,793320,0.793,11.52,6889000,112060,681260,0,reported
+IRL,Ireland,Europe,,2025,832850,0.833,12.09,6889000,117330,715520,0,reported
+IMN,Isle of Man,Europe,,1990,3630,0.004,6.37,57000,170,3460,,FAO estimate
+IMN,Isle of Man,Europe,,2000,3630,0.004,6.37,57000,170,3460,,FAO estimate
+IMN,Isle of Man,Europe,,2010,3630,0.004,6.37,57000,170,3460,,FAO estimate
+IMN,Isle of Man,Europe,,2015,3630,0.004,6.37,57000,170,3460,,FAO estimate
+IMN,Isle of Man,Europe,,2020,3670,0.004,6.44,57000,170,3500,,FAO estimate
+IMN,Isle of Man,Europe,,2025,3670,0.004,6.44,57000,170,3500,,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,1990,132000,0.132,6.1,2164000,66000,66000,0,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,2000,153000,0.153,7.07,2164000,65000,88000,0,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,2010,154000,0.154,7.12,2164000,66000,88000,0,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,2015,165000,0.165,7.62,2164000,76000,89000,0,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,2020,140000,0.14,6.47,2164000,55000,85000,0,FAO estimate
+ISR,Israel,Asia,Western and Central Asia,2025,150000,0.15,6.93,2164000,50000,100000,0,FAO estimate
+ITA,Italy,Europe,,1990,7589750,7.59,25.81,29411000,7061010,528750,,reported
+ITA,Italy,Europe,,2000,8369250,8.369,28.3,29571800,7773740,595510,,reported
+ITA,Italy,Europe,,2010,9028040,9.028,30.53,29571800,8393770,634260,89190,reported
+ITA,Italy,Europe,,2015,8907000,8.907,30.12,29571800,8294200,612800,82110,reported
+ITA,Italy,Europe,,2020,9359510,9.36,31.65,29571700,8728070,631440,86400,reported
+ITA,Italy,Europe,,2025,9421960,9.422,31.86,29571700,8798730,623230,93260,reported
+JAM,Jamaica,North and Central America,Caribbean,1990,521300,0.521,48.13,1083000,512510,8790,88680,reported
+JAM,Jamaica,North and Central America,Caribbean,2000,523290,0.523,48.32,1083000,515090,8210,87860,reported
+JAM,Jamaica,North and Central America,Caribbean,2010,552540,0.553,51.02,1083000,544250,8290,85380,reported
+JAM,Jamaica,North and Central America,Caribbean,2015,582110,0.582,53.75,1083000,574040,8070,85550,reported
+JAM,Jamaica,North and Central America,Caribbean,2020,634100,0.634,58.55,1083000,626660,7450,87830,reported
+JAM,Jamaica,North and Central America,Caribbean,2025,686090,0.686,63.35,1083000,679270,6820,90100,reported
+JPN,Japan,Asia,East Asia,1990,24950000,24.95,68.43,36460000,14663000,10287000,,reported
+JPN,Japan,Asia,East Asia,2000,24876000,24.876,68.25,36450000,14545000,10331000,,reported
+JPN,Japan,Asia,East Asia,2010,24966000,24.966,68.49,36450000,14674000,10292000,2782000,reported
+JPN,Japan,Asia,East Asia,2015,24944000,24.944,68.43,36450000,14726000,10218000,2908000,reported
+JPN,Japan,Asia,East Asia,2020,24919000,24.919,68.36,36450000,14799000,10120000,2978000,reported
+JPN,Japan,Asia,East Asia,2025,24908000,24.908,68.33,36450000,14831000,10077000,2974000,reported
+JEY,Jersey,Europe,,1990,600,0.001,5,12000,,,0,FAO estimate
+JEY,Jersey,Europe,,2000,600,0.001,5,12000,,,0,FAO estimate
+JEY,Jersey,Europe,,2010,600,0.001,5,12000,,,0,FAO estimate
+JEY,Jersey,Europe,,2015,600,0.001,5,12000,,,0,FAO estimate
+JEY,Jersey,Europe,,2020,670,0.001,5.58,12000,,,0,FAO estimate
+JEY,Jersey,Europe,,2025,680,0.001,5.67,12000,,,0,FAO estimate
+JOR,Jordan,Asia,Western and Central Asia,1990,70700,0.071,0.8,8824000,40860,29840,20000,reported
+JOR,Jordan,Asia,Western and Central Asia,2000,70700,0.071,0.8,8824000,40860,29840,20000,reported
+JOR,Jordan,Asia,Western and Central Asia,2010,70700,0.071,0.8,8878000,40860,29840,20000,reported
+JOR,Jordan,Asia,Western and Central Asia,2015,70700,0.071,0.8,8878000,40860,29840,20000,reported
+JOR,Jordan,Asia,Western and Central Asia,2020,70700,0.071,0.8,8879400,40860,29840,20000,reported
+JOR,Jordan,Asia,Western and Central Asia,2025,70700,0.071,0.8,8879400,40840,29860,20000,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,1990,3162240,3.162,1.17,269970000,2645220,517030,,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,2000,3156930,3.157,1.17,269970000,2628140,528790,,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,2010,3082180,3.082,1.14,269970000,2637730,444450,,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,2015,3308460,3.308,1.23,269970000,2887620,420840,,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,2020,3451010,3.451,1.28,269970000,3028600,422400,,reported
+KAZ,Kazakhstan,Asia,Western and Central Asia,2025,3520510,3.521,1.3,269970000,3089600,430910,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,1990,3740600,3.741,6.57,56914000,3587900,152700,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,2000,3816210,3.816,6.71,56914000,3663510,152700,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,2010,3878470,3.878,6.81,56914000,3725770,152700,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,2015,3383880,3.384,5.95,56914000,3231180,152700,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,2020,3591460,3.591,6.31,56914000,3438760,152700,,reported
+KEN,Kenya,Africa,Eastern and Southern Africa,2025,3913810,3.914,6.88,56914000,3761110,152700,,reported
+KIR,Kiribati,Oceania,,1990,1070,0.001,1.32,81000,,,,FAO estimate
+KIR,Kiribati,Oceania,,2000,1070,0.001,1.32,81000,,,,FAO estimate
+KIR,Kiribati,Oceania,,2010,1070,0.001,1.32,81000,,,,FAO estimate
+KIR,Kiribati,Oceania,,2015,1070,0.001,1.32,81000,,,,FAO estimate
+KIR,Kiribati,Oceania,,2020,1070,0.001,1.32,81000,,,,FAO estimate
+KIR,Kiribati,Oceania,,2025,1070,0.001,1.32,81000,,,,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,1990,3450,0.003,0.19,1782000,0,3450,0,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,2000,4990,0.005,0.28,1782000,0,4990,0,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,2010,5390,0.005,0.3,1782000,0,5390,0,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,2015,6090,0.006,0.34,1782000,0,6090,0,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,2020,6300,0.006,0.35,1782000,0,6300,0,FAO estimate
+KWT,Kuwait,Asia,Western and Central Asia,2025,6300,0.006,0.35,1782000,0,6300,0,FAO estimate
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,1990,1136420,1.136,5.93,19180000,977320,159100,463400,reported
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,2000,1180900,1.181,6.16,19180000,1015580,165330,463400,reported
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,2010,1226840,1.227,6.4,19180000,1042080,184760,463400,reported
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,2015,1246940,1.247,6.5,19180000,1050080,196860,463400,reported
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,2020,1255160,1.255,6.54,19180000,1169530,85950,463400,reported
+KGZ,Kyrgyzstan,Asia,Western and Central Asia,2025,1255480,1.255,6.55,19180000,1169530,85950,463400,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,1990,14399280,14.399,62.39,23080000,14393370,5910,,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,2000,14050040,14.05,60.88,23080000,14032150,17890,,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,2010,13660590,13.661,59.19,23080000,13550570,110020,,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,2015,13369400,13.369,57.93,23080000,13231440,137960,,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,2020,13212710,13.213,57.25,23080000,12971790,240920,,reported
+LAO,Lao People's Democratic Republic,Asia,South and Southeast Asia,2025,13036040,13.036,56.48,23080000,12658420,377620,,reported
+LVA,Latvia,Europe,,1990,3173000,3.173,50.99,6222700,2858600,314400,15090,reported
+LVA,Latvia,Europe,,2000,3241000,3.241,52.08,6222700,2918900,322100,14850,reported
+LVA,Latvia,Europe,,2010,3372120,3.372,54.19,6222700,3043530,328590,15060,reported
+LVA,Latvia,Europe,,2015,3398620,3.399,54.62,6222700,2978750,419870,15900,reported
+LVA,Latvia,Europe,,2020,3434130,3.434,55.18,6223000,2892100,542030,17090,reported
+LVA,Latvia,Europe,,2025,3466960,3.467,55.71,6223000,2903360,563600,17470,reported
+LBN,Lebanon,Asia,Western and Central Asia,1990,137920,0.138,13.48,1023000,137580,340,,reported
+LBN,Lebanon,Asia,Western and Central Asia,2000,138890,0.139,13.58,1023000,138550,350,,reported
+LBN,Lebanon,Asia,Western and Central Asia,2010,139870,0.14,13.67,1023000,139520,350,,reported
+LBN,Lebanon,Asia,Western and Central Asia,2015,140360,0.14,13.72,1023000,140000,350,,reported
+LBN,Lebanon,Asia,Western and Central Asia,2020,140840,0.141,13.77,1023000,140490,350,,reported
+LBN,Lebanon,Asia,Western and Central Asia,2025,141320,0.141,13.81,1023000,140980,350,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,1990,34520,0.035,1.14,3036000,25850,8670,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,2000,34520,0.035,1.14,3036000,25850,8670,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,2010,34520,0.035,1.14,3036000,25850,8670,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,2015,34520,0.035,1.14,3036000,25850,8670,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,2020,34520,0.035,1.14,3036000,25850,8670,,reported
+LSO,Lesotho,Africa,Eastern and Southern Africa,2025,34520,0.035,1.14,3036000,25850,8670,,reported
+LBR,Liberia,Africa,Western and Central Africa,1990,8008760,8.009,83.15,9632000,7808760,200000,,reported
+LBR,Liberia,Africa,Western and Central Africa,2000,8008760,8.009,83.15,9632000,7808760,200000,,reported
+LBR,Liberia,Africa,Western and Central Africa,2010,7619780,7.62,79.11,9632000,7419780,200000,,reported
+LBR,Liberia,Africa,Western and Central Africa,2015,7036570,7.037,73.05,9632000,6836570,200000,,reported
+LBR,Liberia,Africa,Western and Central Africa,2020,6529420,6.529,67.79,9632000,6329420,200000,,reported
+LBR,Liberia,Africa,Western and Central Africa,2025,6326520,6.327,65.68,9632000,6126520,200000,,reported
+LBY,Libya,Africa,Northern Africa,1990,217000,0.217,0.12,175954000,141050,75950,0,reported
+LBY,Libya,Africa,Northern Africa,2000,213670,0.214,0.12,175954000,138880,74780,0,reported
+LBY,Libya,Africa,Northern Africa,2010,210340,0.21,0.12,175954000,136720,73620,0,reported
+LBY,Libya,Africa,Northern Africa,2015,208670,0.209,0.12,175954000,135640,73040,0,reported
+LBY,Libya,Africa,Northern Africa,2020,207000,0.207,0.12,175954000,134550,72450,0,reported
+LBY,Libya,Africa,Northern Africa,2025,205330,0.205,0.12,175954000,133460,71860,0,reported
+LIE,Liechtenstein,Europe,,1990,5200,0.005,32.5,16000,5200,0,1500,reported
+LIE,Liechtenstein,Europe,,2000,5380,0.005,33.63,16000,5380,0,1500,reported
+LIE,Liechtenstein,Europe,,2010,5550,0.006,34.69,16000,5550,0,1500,reported
+LIE,Liechtenstein,Europe,,2015,5550,0.006,34.69,16000,5550,0,1500,reported
+LIE,Liechtenstein,Europe,,2020,5550,0.006,34.69,16000,5550,0,1500,reported
+LIE,Liechtenstein,Europe,,2025,5980,0.006,37.38,16000,5980,0,1500,reported
+LTU,Lithuania,Europe,,1990,1945000,1.945,31.03,6268000,1534020,410980,20000,reported
+LTU,Lithuania,Europe,,2000,2020000,2.02,32.23,6268000,1553780,466220,21010,reported
+LTU,Lithuania,Europe,,2010,2170000,2.17,34.62,6267500,1634230,535770,26000,reported
+LTU,Lithuania,Europe,,2015,2187000,2.187,34.91,6265000,1601980,585020,26540,reported
+LTU,Lithuania,Europe,,2020,2202190,2.202,35.17,6262000,1616410,585780,27280,reported
+LTU,Lithuania,Europe,,2025,2216340,2.216,35.39,6262000,1626790,589550,27280,reported
+LUX,Luxembourg,Europe,,1990,85800,0.086,33.33,257450,57700,28100,0,reported
+LUX,Luxembourg,Europe,,2000,86700,0.087,33.68,257450,58700,28000,0,reported
+LUX,Luxembourg,Europe,,2010,88700,0.089,34.45,257450,58700,30000,0,reported
+LUX,Luxembourg,Europe,,2015,88700,0.089,34.45,257450,58700,30000,0,reported
+LUX,Luxembourg,Europe,,2020,88700,0.089,34.45,257450,58700,30000,0,reported
+LUX,Luxembourg,Europe,,2025,88700,0.089,34.45,257450,58700,30000,0,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,1990,13677140,13.677,23.52,58154000,13351190,325940,10163480,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,2000,13014360,13.014,22.38,58154000,12704210,310150,9670970,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,2010,11946260,11.946,20.54,58154000,11661560,284690,8877260,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,2015,11145600,11.146,19.16,58180000,10879980,265610,8282290,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,2020,10543470,10.543,18.12,58180000,10292200,251360,7834920,reported
+MDG,Madagascar,Africa,Eastern and Southern Africa,2025,9922080,9.922,17.05,58180000,9685620,236550,7373160,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,1990,3501760,3.502,37.14,9428000,3362600,139100,,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,2000,3081700,3.082,32.69,9428000,2963700,118000,,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,2010,2661700,2.662,28.23,9428000,2564900,96800,,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,2015,2451700,2.452,26,9428000,2365500,86200,,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,2020,2241700,2.242,23.78,9428000,2166000,75700,,reported
+MWI,Malawi,Africa,Eastern and Southern Africa,2025,2031700,2.032,21.55,9428000,1972670,59030,,reported
+MYS,Malaysia,Asia,South and Southeast Asia,1990,20618500,20.619,62.76,32855000,18683820,1934680,1086160,reported
+MYS,Malaysia,Asia,South and Southeast Asia,2000,19691350,19.691,59.93,32855000,18063830,1627520,1086160,reported
+MYS,Malaysia,Asia,South and Southeast Asia,2010,18947650,18.948,57.67,32855000,17638740,1308910,1086160,reported
+MYS,Malaysia,Asia,South and Southeast Asia,2015,19464220,19.464,59.24,32855000,17756220,1708000,1086160,reported
+MYS,Malaysia,Asia,South and Southeast Asia,2020,19184740,19.185,58.39,32855000,17115840,2068900,1086160,reported
+MYS,Malaysia,Asia,South and Southeast Asia,2025,18884740,18.885,57.48,32855000,16525840,2358900,1086160,reported
+MDV,Maldives,Asia,South and Southeast Asia,1990,3720,0.004,12.4,30000,3720,0,3720,reported
+MDV,Maldives,Asia,South and Southeast Asia,2000,3720,0.004,12.4,30000,3720,0,3720,reported
+MDV,Maldives,Asia,South and Southeast Asia,2010,3720,0.004,12.4,30000,3720,0,3720,reported
+MDV,Maldives,Asia,South and Southeast Asia,2015,3720,0.004,12.4,30000,3720,0,3720,reported
+MDV,Maldives,Asia,South and Southeast Asia,2020,3720,0.004,12.4,30000,3720,0,3720,reported
+MDV,Maldives,Asia,South and Southeast Asia,2025,3720,0.004,12.4,30000,3720,0,3720,reported
+MLI,Mali,Africa,Western and Central Africa,1990,13998360,13.998,11.47,122019000,13993980,4380,0,reported
+MLI,Mali,Africa,Western and Central Africa,2000,12992900,12.993,10.65,122019000,12981900,11000,0,reported
+MLI,Mali,Africa,Western and Central Africa,2010,11987440,11.987,9.82,122019000,11753930,233510,0,reported
+MLI,Mali,Africa,Western and Central Africa,2015,11484710,11.485,9.41,122019000,11071980,412730,0,reported
+MLI,Mali,Africa,Western and Central Africa,2020,10981980,10.982,9,122019000,10491010,490970,0,reported
+MLI,Mali,Africa,Western and Central Africa,2025,10479250,10.479,8.59,122019000,9951920,527330,0,reported
+MLT,Malta,Europe,,1990,350,0,1.09,32000,350,0,0,FAO estimate
+MLT,Malta,Europe,,2000,350,0,1.09,32000,350,0,0,FAO estimate
+MLT,Malta,Europe,,2010,350,0,1.09,32000,350,0,0,FAO estimate
+MLT,Malta,Europe,,2015,350,0,1.09,32000,350,0,0,FAO estimate
+MLT,Malta,Europe,,2020,460,0,1.44,32000,350,110,0,FAO estimate
+MLT,Malta,Europe,,2025,470,0,1.47,32000,350,120,0,FAO estimate
+MHL,Marshall Islands,Oceania,,1990,9400,0.009,52.22,18000,6270,3130,6270,reported
+MHL,Marshall Islands,Oceania,,2000,9400,0.009,52.22,18000,6270,3130,6270,reported
+MHL,Marshall Islands,Oceania,,2010,9400,0.009,52.22,18000,6270,3130,6270,reported
+MHL,Marshall Islands,Oceania,,2015,9400,0.009,52.22,18000,6270,3130,6270,reported
+MHL,Marshall Islands,Oceania,,2020,9710,0.01,53.94,18000,6630,3080,6630,reported
+MHL,Marshall Islands,Oceania,,2025,9710,0.01,53.94,18000,6630,3080,6630,reported
+MTQ,Martinique,North and Central America,Caribbean,1990,47840,0.048,45.13,106000,45400,2440,2080,reported
+MTQ,Martinique,North and Central America,Caribbean,2000,48740,0.049,45.98,106000,46150,2590,2080,reported
+MTQ,Martinique,North and Central America,Caribbean,2010,50290,0.05,47.44,106000,47610,2680,2080,reported
+MTQ,Martinique,North and Central America,Caribbean,2015,51290,0.051,48.39,106000,48590,2700,2080,reported
+MTQ,Martinique,North and Central America,Caribbean,2020,52290,0.052,49.33,106000,49590,2700,2080,reported
+MTQ,Martinique,North and Central America,Caribbean,2025,52670,0.053,49.69,106000,49970,2700,2080,reported
+MRT,Mauritania,Africa,Northern Africa,1990,927150,0.927,0.9,103070000,829530,97610,0,reported
+MRT,Mauritania,Africa,Northern Africa,2000,953430,0.953,0.93,103070000,768370,185050,0,reported
+MRT,Mauritania,Africa,Northern Africa,2010,979700,0.98,0.95,103070000,707220,272480,0,reported
+MRT,Mauritania,Africa,Northern Africa,2015,992840,0.993,0.96,103070000,676640,316200,0,reported
+MRT,Mauritania,Africa,Northern Africa,2020,1005980,1.006,0.98,103070000,646060,359920,0,reported
+MRT,Mauritania,Africa,Northern Africa,2025,1019130,1.019,0.99,103070000,615470,403660,0,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,1990,41070,0.041,20.23,203000,23820,17250,,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,2000,41930,0.042,20.66,203000,23820,18110,,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,2010,38360,0.038,18.9,203000,20310,18050,,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,2015,38300,0.038,18.87,203000,20300,18000,,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,2020,38290,0.038,18.86,203000,20300,17990,,reported
+MUS,Mauritius,Africa,Eastern and Southern Africa,2025,38290,0.038,18.86,203000,20300,17990,,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,1990,19250,0.019,51.47,37400,19070,180,1670,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,2000,14790,0.015,39.55,37400,14490,300,1150,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,2010,10410,0.01,27.83,37400,9950,460,740,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,2015,10050,0.01,26.87,37400,9550,510,740,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,2020,9770,0.01,26.12,37400,9170,600,740,reported
+MYT,Mayotte,Africa,Eastern and Southern Africa,2025,9600,0.01,25.67,37400,8860,740,740,reported
+MEX,Mexico,North and Central America,North America,1990,71803930,71.804,36.94,194395000,71747480,56450,41097380,reported
+MEX,Mexico,North and Central America,North America,2000,69593660,69.594,35.8,194395000,69536740,56920,36033660,reported
+MEX,Mexico,North and Central America,North America,2010,68155650,68.156,35.06,194395000,68071840,83810,33789380,reported
+MEX,Mexico,North and Central America,North America,2015,67543260,67.543,34.75,194395000,67442090,101170,33527340,reported
+MEX,Mexico,North and Central America,North America,2020,66904420,66.904,34.42,194395000,66786730,117690,33334650,reported
+MEX,Mexico,North and Central America,North America,2025,66265590,66.266,34.09,194395000,66131380,134210,33045630,reported
+FSM,Micronesia (Federated States of),Oceania,,1990,63580,0.064,90.83,70000,43330,20250,30500,reported
+FSM,Micronesia (Federated States of),Oceania,,2000,63860,0.064,91.23,70000,46630,17230,33960,reported
+FSM,Micronesia (Federated States of),Oceania,,2010,64130,0.064,91.61,70000,49920,14210,38290,reported
+FSM,Micronesia (Federated States of),Oceania,,2015,64270,0.064,91.81,70000,50060,14210,38290,reported
+FSM,Micronesia (Federated States of),Oceania,,2020,64420,0.064,92.03,70000,50210,14210,38290,reported
+FSM,Micronesia (Federated States of),Oceania,,2025,64570,0.065,92.24,70000,50360,14210,38290,reported
+MCO,Monaco,Europe,,1990,0,0,0,200,0,0,0,FAO estimate
+MCO,Monaco,Europe,,2000,0,0,0,200,0,0,0,FAO estimate
+MCO,Monaco,Europe,,2010,0,0,0,200,0,0,0,FAO estimate
+MCO,Monaco,Europe,,2015,0,0,0,200,0,0,0,FAO estimate
+MCO,Monaco,Europe,,2020,0,0,0,200,0,0,0,FAO estimate
+MCO,Monaco,Europe,,2025,0,0,0,200,0,0,0,FAO estimate
+MNG,Mongolia,Asia,East Asia,1990,14352000,14.352,9.27,154743870,14350560,1440,,reported
+MNG,Mongolia,Asia,East Asia,2000,14263900,14.264,9.22,154743870,14262470,1430,,reported
+MNG,Mongolia,Asia,East Asia,2010,14183900,14.184,9.11,155729240,14182480,1420,,reported
+MNG,Mongolia,Asia,East Asia,2015,14178330,14.178,9.1,155725540,14176910,1420,,reported
+MNG,Mongolia,Asia,East Asia,2020,14178330,14.178,9.1,155750680,14170420,7910,,reported
+MNG,Mongolia,Asia,East Asia,2025,14178330,14.178,9.1,155750680,14170420,7910,,reported
+MNE,Montenegro,Europe,,1990,626000,0.626,46.54,1345000,618000,8000,1600,reported
+MNE,Montenegro,Europe,,2000,626000,0.626,46.54,1345000,618000,8000,1600,reported
+MNE,Montenegro,Europe,,2010,827000,0.827,61.49,1345000,819000,8000,1600,reported
+MNE,Montenegro,Europe,,2015,827000,0.827,61.49,1345000,819000,8000,1600,reported
+MNE,Montenegro,Europe,,2020,827000,0.827,61.49,1345000,819000,8000,1600,reported
+MNE,Montenegro,Europe,,2025,827000,0.827,61.49,1345000,819000,8000,1600,reported
+MSR,Montserrat,North and Central America,Caribbean,1990,3500,0.004,35,10000,3500,0,,FAO estimate
+MSR,Montserrat,North and Central America,Caribbean,2000,2420,0.002,24.2,10000,2420,0,,FAO estimate
+MSR,Montserrat,North and Central America,Caribbean,2010,2420,0.002,24.2,10000,2420,0,,FAO estimate
+MSR,Montserrat,North and Central America,Caribbean,2015,2420,0.002,24.2,10000,2420,0,,FAO estimate
+MSR,Montserrat,North and Central America,Caribbean,2020,2420,0.002,24.2,10000,2420,0,,FAO estimate
+MSR,Montserrat,North and Central America,Caribbean,2025,2420,0.002,24.2,10000,2420,0,,FAO estimate
+MAR,Morocco,Africa,Northern Africa,1990,5700990,5.701,12.77,44630000,5222750,478240,0,reported
+MAR,Morocco,Africa,Northern Africa,2000,5698670,5.699,12.77,44630000,5159450,539220,0,reported
+MAR,Morocco,Africa,Northern Africa,2010,5695700,5.696,12.76,44630000,5149930,545770,0,reported
+MAR,Morocco,Africa,Northern Africa,2015,5689900,5.69,12.75,44630000,5140800,549100,0,reported
+MAR,Morocco,Africa,Northern Africa,2020,5693770,5.694,12.76,44630000,5119280,574490,0,reported
+MAR,Morocco,Africa,Northern Africa,2025,5695340,5.695,12.76,44630000,5108520,586820,0,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,1990,41588910,41.589,52.89,78638000,41550910,38000,,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,2000,38918620,38.919,49.49,78638000,38880620,38000,,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,2010,36248330,36.248,46.1,78638000,36193690,54640,,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,2015,34913190,34.913,44.4,78638000,34847200,65990,,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,2020,33578040,33.578,42.7,78638000,33503770,74270,,reported
+MOZ,Mozambique,Africa,Eastern and Southern Africa,2025,32242900,32.243,41,78638000,32158640,84260,,reported
+MMR,Myanmar,Asia,South and Southeast Asia,1990,39218480,39.218,60.01,65354000,38824480,394000,3192000,FAO estimate
+MMR,Myanmar,Asia,South and Southeast Asia,2000,34868110,34.868,53.35,65354000,34172110,696000,3192000,FAO estimate
+MMR,Myanmar,Asia,South and Southeast Asia,2010,31441000,31.441,48.13,65326000,30452500,988500,3192000,FAO estimate
+MMR,Myanmar,Asia,South and Southeast Asia,2015,29992440,29.992,45.92,65308000,28848600,1143840,3192000,FAO estimate
+MMR,Myanmar,Asia,South and Southeast Asia,2020,28543880,28.544,43.73,65267000,27244730,1299150,3192000,FAO estimate
+MMR,Myanmar,Asia,South and Southeast Asia,2025,27095320,27.095,41.51,65267000,25640860,1454460,3192000,FAO estimate
+NAM,Namibia,Africa,Eastern and Southern Africa,1990,8769170,8.769,10.65,82329000,8769170,0,0,reported
+NAM,Namibia,Africa,Eastern and Southern Africa,2000,8059080,8.059,9.79,82329000,8059080,0,0,reported
+NAM,Namibia,Africa,Eastern and Southern Africa,2010,8052630,8.053,9.78,82329000,8052630,0,0,reported
+NAM,Namibia,Africa,Eastern and Southern Africa,2015,8049410,8.049,9.78,82329000,8049410,0,0,reported
+NAM,Namibia,Africa,Eastern and Southern Africa,2020,8046180,8.046,9.77,82329000,8046180,0,0,reported
+NAM,Namibia,Africa,Eastern and Southern Africa,2025,8042960,8.043,9.77,82329000,8042960,0,0,reported
+NRU,Naoero,Oceania,,1990,0,0,0,2000,0,0,0,reported
+NRU,Naoero,Oceania,,2000,0,0,0,2000,0,0,0,reported
+NRU,Naoero,Oceania,,2010,0,0,0,2000,0,0,0,reported
+NRU,Naoero,Oceania,,2015,0,0,0,2000,0,0,0,reported
+NRU,Naoero,Oceania,,2020,0,0,0,2000,0,0,0,reported
+NRU,Naoero,Oceania,,2025,0,0,0,2000,0,0,0,reported
+NPL,Nepal,Asia,South and Southeast Asia,1990,5748110,5.748,40.2,14300000,5377800,370310,740040,reported
+NPL,Nepal,Asia,South and Southeast Asia,2000,5915520,5.916,41.27,14335000,5545210,370310,720880,reported
+NPL,Nepal,Asia,South and Southeast Asia,2010,6082930,6.083,42.43,14335000,5712480,370450,742620,reported
+NPL,Nepal,Asia,South and Southeast Asia,2015,6100450,6.1,42.56,14335000,5730150,370300,775290,reported
+NPL,Nepal,Asia,South and Southeast Asia,2020,6183350,6.183,43.13,14335000,5813340,370010,773870,reported
+NPL,Nepal,Asia,South and Southeast Asia,2025,6266250,6.266,43.71,14335000,5896240,370010,773870,reported
+NLD,Netherlands (Kingdom of the),Europe,,1990,345330,0.345,10.23,3376000,49950,295380,0,reported
+NLD,Netherlands (Kingdom of the),Europe,,2000,359500,0.359,10.65,3376000,45940,313560,0,reported
+NLD,Netherlands (Kingdom of the),Europe,,2010,373480,0.373,11.07,3373000,40870,332610,0,reported
+NLD,Netherlands (Kingdom of the),Europe,,2015,364830,0.365,10.84,3367000,39930,324900,0,reported
+NLD,Netherlands (Kingdom of the),Europe,,2020,367080,0.367,10.9,3367000,42250,324830,0,reported
+NLD,Netherlands (Kingdom of the),Europe,,2025,369330,0.369,10.97,3367000,42510,326820,0,reported
+NCL,New Caledonia,Oceania,,1990,831130,0.831,45.47,1828000,822090,9040,337600,reported
+NCL,New Caledonia,Oceania,,2000,837850,0.838,45.83,1828000,828010,9840,337600,reported
+NCL,New Caledonia,Oceania,,2010,839020,0.839,45.9,1828000,828010,11020,337600,reported
+NCL,New Caledonia,Oceania,,2015,892610,0.893,48.83,1828000,887310,5300,,reported
+NCL,New Caledonia,Oceania,,2020,892610,0.893,48.83,1828000,887310,5300,,reported
+NCL,New Caledonia,Oceania,,2025,892610,0.893,48.83,1828000,887310,5300,,reported
+NZL,New Zealand,Oceania,,1990,9372270,9.372,35.59,26331000,7841150,1531120,2109830,reported
+NZL,New Zealand,Oceania,,2000,9850440,9.85,37.41,26331000,7825320,2025120,2107550,reported
+NZL,New Zealand,Oceania,,2010,9848120,9.848,37.4,26331000,7823800,2024320,2171150,reported
+NZL,New Zealand,Oceania,,2015,9846610,9.847,37.4,26331000,7821510,2025100,1973250,reported
+NZL,New Zealand,Oceania,,2020,9965290,9.965,37.85,26331000,7842290,2123000,2000060,reported
+NZL,New Zealand,Oceania,,2025,10303030,10.303,39.13,26331000,7868610,2434420,2000060,reported
+NIC,Nicaragua,North and Central America,Central America,1990,7098900,7.099,58.99,12034000,7098900,0,,reported
+NIC,Nicaragua,North and Central America,Central America,2000,6105700,6.106,50.74,12034000,6105700,0,,reported
+NIC,Nicaragua,North and Central America,Central America,2010,5112500,5.112,42.48,12034000,5086400,26140,,reported
+NIC,Nicaragua,North and Central America,Central America,2015,5001900,5.002,41.56,12034000,4937400,64470,,reported
+NIC,Nicaragua,North and Central America,Central America,2020,4891330,4.891,40.65,12034000,4793200,98170,,reported
+NIC,Nicaragua,North and Central America,Central America,2025,4780700,4.781,39.73,12034000,4648800,131880,,reported
+NER,Niger,Africa,Western and Central Africa,1990,1945000,1.945,1.54,126670000,1897000,47500,220000,reported
+NER,Niger,Africa,Western and Central Africa,2000,1328100,1.328,1.05,126670000,1255100,72500,220000,reported
+NER,Niger,Africa,Western and Central Africa,2010,1203900,1.204,0.95,126670000,1105900,98000,220000,reported
+NER,Niger,Africa,Western and Central Africa,2015,1141800,1.142,0.9,126670000,1031800,110000,220000,reported
+NER,Niger,Africa,Western and Central Africa,2020,1079700,1.08,0.85,126670000,957200,122500,220000,reported
+NER,Niger,Africa,Western and Central Africa,2025,1055100,1.055,0.83,126670000,857600,197500,220000,reported
+NGA,Nigeria,Africa,Western and Central Africa,1990,21570860,21.571,23.68,91077000,19958760,1612100,,reported
+NGA,Nigeria,Africa,Western and Central Africa,2000,20302030,20.302,22.29,91077000,18391130,1910900,,reported
+NGA,Nigeria,Africa,Western and Central Africa,2010,19033200,19.033,20.9,91077000,16823490,2209700,,reported
+NGA,Nigeria,Africa,Western and Central Africa,2015,18398780,18.399,20.2,91077000,16039680,2359110,,reported
+NGA,Nigeria,Africa,Western and Central Africa,2020,17764370,17.764,19.5,91077000,15255840,2508490,,reported
+NGA,Nigeria,Africa,Western and Central Africa,2025,17129960,17.13,18.81,91077000,14472000,2657870,,reported
+NIU,Niue,Oceania,,1990,18930,0.019,72.81,26000,18930,10,5400,reported
+NIU,Niue,Oceania,,2000,18830,0.019,72.42,26000,18830,10,5400,reported
+NIU,Niue,Oceania,,2010,18770,0.019,72.19,26000,18770,10,5400,reported
+NIU,Niue,Oceania,,2015,18820,0.019,72.38,26000,18820,10,5400,reported
+NIU,Niue,Oceania,,2020,18870,0.019,72.58,26000,18870,10,5400,reported
+NIU,Niue,Oceania,,2025,18870,0.019,72.58,26000,18870,10,5400,reported
+NFK,Norfolk Island,Oceania,,1990,490,0,12.25,4000,440,50,,FAO estimate
+NFK,Norfolk Island,Oceania,,2000,490,0,12.25,4000,440,50,,FAO estimate
+NFK,Norfolk Island,Oceania,,2010,490,0,12.25,4000,440,50,,FAO estimate
+NFK,Norfolk Island,Oceania,,2015,490,0,12.25,4000,440,50,,FAO estimate
+NFK,Norfolk Island,Oceania,,2020,490,0,12.25,4000,440,50,,FAO estimate
+NFK,Norfolk Island,Oceania,,2025,490,0,12.25,4000,440,50,,FAO estimate
+MKD,North Macedonia,Europe,,1990,912000,0.912,35.86,2543000,,,,reported
+MKD,North Macedonia,Europe,,2000,957550,0.958,37.65,2543000,,,,reported
+MKD,North Macedonia,Europe,,2010,960430,0.96,38.08,2522000,,,,reported
+MKD,North Macedonia,Europe,,2015,994400,0.994,39.43,2522000,,,,reported
+MKD,North Macedonia,Europe,,2020,1042320,1.042,41.33,2522000,,,,reported
+MKD,North Macedonia,Europe,,2025,1026100,1.026,40.69,2522000,,,,reported
+MNP,Northern Mariana Islands,Oceania,,1990,20320,0.02,44.17,46000,20320,0,,reported
+MNP,Northern Mariana Islands,Oceania,,2000,20320,0.02,44.17,46000,20320,0,,reported
+MNP,Northern Mariana Islands,Oceania,,2010,20320,0.02,44.17,46000,20320,0,,reported
+MNP,Northern Mariana Islands,Oceania,,2015,24360,0.024,52.96,46000,24360,0,,reported
+MNP,Northern Mariana Islands,Oceania,,2020,24360,0.024,52.96,46000,24360,0,,reported
+MNP,Northern Mariana Islands,Oceania,,2025,24360,0.024,52.96,46000,24360,0,,reported
+NOR,Norway,Europe,,1990,12216870,12.217,40.15,30424600,11127870,1089000,155960,reported
+NOR,Norway,Europe,,2000,12198480,12.198,40.09,30424600,10873480,1325000,155960,reported
+NOR,Norway,Europe,,2010,12149290,12.149,39.93,30424850,10699930,1449360,155960,reported
+NOR,Norway,Europe,,2015,12132980,12.133,39.89,30419300,10630900,1502080,199000,reported
+NOR,Norway,Europe,,2020,12120810,12.121,39.86,30407310,10575020,1545790,224540,reported
+NOR,Norway,Europe,,2025,12108640,12.109,39.83,30404080,10562850,1545790,224540,reported
+OMN,Oman,Asia,Western and Central Asia,1990,1600,0.002,0.01,30950000,1570,30,0,reported
+OMN,Oman,Asia,Western and Central Asia,2000,1600,0.002,0.01,30950000,1570,30,0,reported
+OMN,Oman,Asia,Western and Central Asia,2010,1600,0.002,0.01,30950000,1570,30,0,reported
+OMN,Oman,Asia,Western and Central Asia,2015,1600,0.002,0.01,30950000,1570,30,0,reported
+OMN,Oman,Asia,Western and Central Asia,2020,1600,0.002,0.01,30950000,1570,30,0,reported
+OMN,Oman,Asia,Western and Central Asia,2025,1600,0.002,0.01,30950000,1570,30,0,reported
+PAK,Pakistan,Asia,South and Southeast Asia,1990,3461010,3.461,4.49,77088000,3357510,103500,1504880,reported
+PAK,Pakistan,Asia,South and Southeast Asia,2000,3316910,3.317,4.3,77088000,3210910,106000,1465190,reported
+PAK,Pakistan,Asia,South and Southeast Asia,2010,3164830,3.165,4.11,77088000,3056330,108500,1407870,reported
+PAK,Pakistan,Asia,South and Southeast Asia,2015,3036050,3.036,3.94,77088000,2925810,110240,1272330,reported
+PAK,Pakistan,Asia,South and Southeast Asia,2020,3088530,3.089,4.01,77088000,2970730,117800,1225300,reported
+PAK,Pakistan,Asia,South and Southeast Asia,2025,3192460,3.192,4.14,77088000,3065720,126740,1212330,reported
+PLW,Palau,Oceania,,1990,38150,0.038,82.93,46000,19080,19080,6680,reported
+PLW,Palau,Oceania,,2000,39580,0.04,86.04,46000,19790,19790,6100,reported
+PLW,Palau,Oceania,,2010,40560,0.041,88.17,46000,20280,20280,7060,reported
+PLW,Palau,Oceania,,2015,40990,0.041,89.11,46000,20490,20490,7730,reported
+PLW,Palau,Oceania,,2020,41420,0.041,90.04,46000,20710,20710,8400,reported
+PLW,Palau,Oceania,,2025,41870,0.042,91.02,46000,20940,20940,9070,reported
+PSE,Palestine,Asia,Western and Central Asia,1990,9080,0.009,1.51,602000,7980,1100,,FAO estimate
+PSE,Palestine,Asia,Western and Central Asia,2000,9080,0.009,1.51,602000,7980,1100,,FAO estimate
+PSE,Palestine,Asia,Western and Central Asia,2010,9980,0.01,1.66,602000,8770,1210,,FAO estimate
+PSE,Palestine,Asia,Western and Central Asia,2015,10570,0.011,1.76,602000,9290,1280,,FAO estimate
+PSE,Palestine,Asia,Western and Central Asia,2020,11100,0.011,1.84,602000,9760,1340,,FAO estimate
+PSE,Palestine,Asia,Western and Central Asia,2025,11100,0.011,1.84,602000,9760,1340,,FAO estimate
+PAN,Panama,North and Central America,Central America,1990,4956040,4.956,66.67,7434000,4944990,11050,,reported
+PAN,Panama,North and Central America,Central America,2000,4790780,4.791,64.44,7434000,4757980,32800,,reported
+PAN,Panama,North and Central America,Central America,2010,4676630,4.677,62.91,7434000,4620730,55890,,reported
+PAN,Panama,North and Central America,Central America,2015,4644750,4.645,62.67,7412000,4583380,61380,,reported
+PAN,Panama,North and Central America,Central America,2020,4629680,4.63,62.41,7418000,4563990,65690,,reported
+PAN,Panama,North and Central America,Central America,2025,4614610,4.615,62.21,7418000,4539540,75070,,reported
+PNG,Papua New Guinea,Oceania,,1990,34614360,34.614,76.44,45286000,34565370,48990,19739760,reported
+PNG,Papua New Guinea,Oceania,,2000,34395220,34.395,75.95,45286000,34346220,49000,19672740,reported
+PNG,Papua New Guinea,Oceania,,2010,34176040,34.176,75.47,45286000,34127030,49010,19605720,reported
+PNG,Papua New Guinea,Oceania,,2015,34153010,34.153,75.42,45286000,34104000,49010,19572210,reported
+PNG,Papua New Guinea,Oceania,,2020,34047710,34.048,75.18,45286000,33993930,53790,19508210,reported
+PNG,Papua New Guinea,Oceania,,2025,34028960,34.029,75.14,45286000,33970430,58590,19444210,reported
+PRY,Paraguay,South America,,1990,25679680,25.68,64.64,39730000,25679680,0,,reported
+PRY,Paraguay,South America,,2000,21909710,21.91,55.15,39730000,21909710,0,,reported
+PRY,Paraguay,South America,,2010,18139750,18.14,45.66,39730000,18139750,0,,reported
+PRY,Paraguay,South America,,2015,16369670,16.37,41.2,39730000,16369670,0,,reported
+PRY,Paraguay,South America,,2020,15115940,15.116,38.05,39730000,15063810,52130,,reported
+PRY,Paraguay,South America,,2025,14297390,14.297,35.99,39730000,13975700,321690,,reported
+PER,Peru,South America,,1990,77037890,77.038,60.19,128000000,76971870,66020,43911600,reported
+PER,Peru,South America,,2000,74044520,74.045,57.85,128000000,73970930,73590,42205380,reported
+PER,Peru,South America,,2010,71051150,71.051,55.51,128000000,70957840,93310,40499150,reported
+PER,Peru,South America,,2015,69554460,69.554,54.34,128000000,69425800,128660,39646040,reported
+PER,Peru,South America,,2020,68656450,68.656,53.64,128000000,68496560,159890,39134180,reported
+PER,Peru,South America,,2025,67159760,67.16,52.47,128000000,66968640,191120,38281060,reported
+PHL,Philippines,Asia,South and Southeast Asia,1990,7778810,7.779,26.09,29817000,7488190,290620,861000,reported
+PHL,Philippines,Asia,South and Southeast Asia,2000,7309260,7.309,24.51,29817000,6988680,320590,617000,reported
+PHL,Philippines,Asia,South and Southeast Asia,2010,6839720,6.84,22.94,29817000,6489160,350550,258100,reported
+PHL,Philippines,Asia,South and Southeast Asia,2015,7014150,7.014,23.52,29817000,6648620,365540,229940,reported
+PHL,Philippines,Asia,South and Southeast Asia,2020,7226390,7.226,24.24,29817000,6687560,538830,224520,reported
+PHL,Philippines,Asia,South and Southeast Asia,2025,7438640,7.439,24.95,29817000,6726530,712110,219100,reported
+PCN,Pitcairn,Oceania,,1990,3690,0.004,78.51,4700,,,,FAO estimate
+PCN,Pitcairn,Oceania,,2000,3690,0.004,78.51,4700,,,,FAO estimate
+PCN,Pitcairn,Oceania,,2010,3690,0.004,78.51,4700,,,,FAO estimate
+PCN,Pitcairn,Oceania,,2015,3690,0.004,78.51,4700,,,,FAO estimate
+PCN,Pitcairn,Oceania,,2020,3690,0.004,78.51,4700,,,,FAO estimate
+PCN,Pitcairn,Oceania,,2025,3690,0.004,78.51,4700,,,,FAO estimate
+POL,Poland,Europe,,1990,8882000,8.882,29,30629000,,,,reported
+POL,Poland,Europe,,2000,9059000,9.059,29.58,30629000,,,,reported
+POL,Poland,Europe,,2010,9329000,9.329,30.46,30628000,,,,reported
+POL,Poland,Europe,,2015,9420000,9.42,30.77,30619000,2072400,7347600,,reported
+POL,Poland,Europe,,2020,9464200,9.464,30.92,30613000,2082100,7382100,,reported
+POL,Poland,Europe,,2025,9495000,9.495,31.02,30613000,2088900,7406100,,reported
+PRT,Portugal,Europe,,1990,3438420,3.438,37.58,9150000,1223830,2214600,25440,reported
+PRT,Portugal,Europe,,2000,3348570,3.349,36.6,9150000,1020140,2328350,25380,reported
+PRT,Portugal,Europe,,2010,3251880,3.252,35.5,9159000,840880,2411010,24850,reported
+PRT,Portugal,Europe,,2015,3311830,3.312,36.15,9160560,852120,2459710,24820,reported
+PRT,Portugal,Europe,,2020,3334390,3.334,36.4,9160560,863360,2471030,24790,reported
+PRT,Portugal,Europe,,2025,3362630,3.363,36.71,9160560,874600,2488020,24770,reported
+PRI,Puerto Rico,North and Central America,Caribbean,1990,303830,0.304,34.25,887000,303830,0,0,reported
+PRI,Puerto Rico,North and Central America,Caribbean,2000,429150,0.429,48.38,887000,429150,0,0,reported
+PRI,Puerto Rico,North and Central America,Caribbean,2010,491450,0.491,55.41,887000,491450,0,0,reported
+PRI,Puerto Rico,North and Central America,Caribbean,2015,488180,0.488,55.04,887000,488180,0,0,reported
+PRI,Puerto Rico,North and Central America,Caribbean,2020,473240,0.473,53.35,887000,473240,0,0,reported
+PRI,Puerto Rico,North and Central America,Caribbean,2025,502820,0.503,56.69,887000,502820,0,0,reported
+QAT,Qatar,Asia,Western and Central Asia,1990,1400,0.001,0.12,1161000,1330,70,0,reported
+QAT,Qatar,Asia,Western and Central Asia,2000,1400,0.001,0.12,1161000,1330,70,0,reported
+QAT,Qatar,Asia,Western and Central Asia,2010,1400,0.001,0.12,1161000,1330,70,0,reported
+QAT,Qatar,Asia,Western and Central Asia,2015,1400,0.001,0.12,1149000,1330,70,0,reported
+QAT,Qatar,Asia,Western and Central Asia,2020,1400,0.001,0.12,1149000,1330,70,0,reported
+QAT,Qatar,Asia,Western and Central Asia,2025,1400,0.001,0.12,1149000,1330,70,0,reported
+KOR,Republic of Korea,Asia,East Asia,1990,6551000,6.551,67.91,9646000,4642000,1909000,,reported
+KOR,Republic of Korea,Asia,East Asia,2000,6476000,6.476,67.14,9646000,4404000,2072000,,reported
+KOR,Republic of Korea,Asia,East Asia,2010,6387000,6.387,65.71,9720000,4152000,2235000,,reported
+KOR,Republic of Korea,Asia,East Asia,2015,6337000,6.337,65.03,9744500,4056000,2281000,,reported
+KOR,Republic of Korea,Asia,East Asia,2020,6298000,6.298,64.53,9760000,4031000,2267000,,reported
+KOR,Republic of Korea,Asia,East Asia,2025,6279130,6.279,64.34,9760000,4019000,2260000,,reported
+MDA,Republic of Moldova,Europe,,1990,325400,0.325,9.9,3287000,179000,146400,,reported
+MDA,Republic of Moldova,Europe,,2000,344400,0.344,10.47,3288000,189400,155000,,reported
+MDA,Republic of Moldova,Europe,,2010,374500,0.374,11.4,3285000,162500,212000,,reported
+MDA,Republic of Moldova,Europe,,2015,386400,0.386,11.75,3288000,167700,218700,,reported
+MDA,Republic of Moldova,Europe,,2020,373200,0.373,11.35,3288460,162000,211200,,reported
+MDA,Republic of Moldova,Europe,,2025,370300,0.37,11.26,3288460,160700,209600,,reported
+REU,Réunion,Africa,Eastern and Southern Africa,1990,67950,0.068,27.18,250000,62570,5380,53000,reported
+REU,Réunion,Africa,Eastern and Southern Africa,2000,70970,0.071,28.39,250000,65590,5380,53000,reported
+REU,Réunion,Africa,Eastern and Southern Africa,2010,73990,0.074,29.6,250000,68610,5380,53000,reported
+REU,Réunion,Africa,Eastern and Southern Africa,2015,76050,0.076,30.3,251000,70670,5380,53000,reported
+REU,Réunion,Africa,Eastern and Southern Africa,2020,77070,0.077,30.71,251000,71690,5380,53000,reported
+REU,Réunion,Africa,Eastern and Southern Africa,2025,77150,0.077,30.74,251000,71770,5380,66040,reported
+ROU,Romania,Europe,,1990,6371000,6.371,27.78,22935000,5843000,528000,71080,reported
+ROU,Romania,Europe,,2000,6366000,6.366,27.71,22971000,5838000,528000,71080,reported
+ROU,Romania,Europe,,2010,6515000,6.515,28.32,23005000,5975000,540000,71080,reported
+ROU,Romania,Europe,,2015,6900960,6.901,29.99,23008000,5944470,956490,71080,reported
+ROU,Romania,Europe,,2020,6929050,6.929,30.12,23008000,6033980,895070,71080,reported
+ROU,Romania,Europe,,2025,6957130,6.957,30.24,23008000,6280690,676440,71080,reported
+RUS,Russian Federation,Europe,,1990,811641290,811.641,49.52,1638995000,794622630,17018660,300434900,reported
+RUS,Russian Federation,Europe,,2000,812445370,812.445,49.6,1638134000,794139900,18305470,302209200,reported
+RUS,Russian Federation,Europe,,2010,821501930,821.502,50.16,1637687000,801258800,20243130,303983600,reported
+RUS,Russian Federation,Europe,,2015,823206170,823.206,50.27,1637687000,802757550,20448620,304870800,reported
+RUS,Russian Federation,Europe,,2020,828432200,828.432,50.59,1637687000,807809200,20623000,305758000,reported
+RUS,Russian Federation,Europe,,2025,832629930,832.63,50.84,1637687000,811832550,20797380,306645200,reported
+RWA,Rwanda,Africa,Western and Central Africa,1990,436850,0.437,17.71,2467000,204390,232460,,reported
+RWA,Rwanda,Africa,Western and Central Africa,2000,409230,0.409,16.59,2467000,160910,248310,,reported
+RWA,Rwanda,Africa,Western and Central Africa,2010,416240,0.416,16.87,2467000,139200,277040,,reported
+RWA,Rwanda,Africa,Western and Central Africa,2015,489030,0.489,19.82,2467000,171890,317150,,reported
+RWA,Rwanda,Africa,Western and Central Africa,2020,561830,0.562,22.77,2467000,204580,357250,,reported
+RWA,Rwanda,Africa,Western and Central Africa,2025,634630,0.635,25.72,2467000,237280,397350,,reported
+BLM,Saint Barthélemy,North and Central America,Caribbean,1990,170,0,8.5,2000,170,0,0,FAO estimate
+BLM,Saint Barthélemy,North and Central America,Caribbean,2000,170,0,8.5,2000,170,0,0,FAO estimate
+BLM,Saint Barthélemy,North and Central America,Caribbean,2010,170,0,8.5,2000,170,0,0,FAO estimate
+BLM,Saint Barthélemy,North and Central America,Caribbean,2015,170,0,8.5,2000,170,0,0,FAO estimate
+BLM,Saint Barthélemy,North and Central America,Caribbean,2020,170,0,8.5,2000,170,0,0,FAO estimate
+BLM,Saint Barthélemy,North and Central America,Caribbean,2025,170,0,8.5,2000,170,0,0,FAO estimate
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,1990,11000,0.011,42.31,26000,11000,0,5100,reported
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,2000,11000,0.011,42.31,26000,11000,0,5100,reported
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,2010,11000,0.011,42.31,26000,11000,0,5100,reported
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,2015,11000,0.011,42.31,26000,11000,0,5100,reported
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,2020,11000,0.011,42.31,26000,11000,0,5100,reported
+KNA,Saint Kitts and Nevis,North and Central America,Caribbean,2025,11000,0.011,42.31,26000,11000,0,5100,reported
+LCA,Saint Lucia,North and Central America,Caribbean,1990,27060,0.027,44.36,61000,27060,0,0,reported
+LCA,Saint Lucia,North and Central America,Caribbean,2000,29060,0.029,47.64,61000,29060,0,0,reported
+LCA,Saint Lucia,North and Central America,Caribbean,2010,31060,0.031,50.92,61000,31060,0,0,reported
+LCA,Saint Lucia,North and Central America,Caribbean,2015,32060,0.032,52.56,61000,32060,0,0,reported
+LCA,Saint Lucia,North and Central America,Caribbean,2020,32590,0.033,53.43,61000,32590,0,0,reported
+LCA,Saint Lucia,North and Central America,Caribbean,2025,32840,0.033,53.84,61000,32840,0,0,reported
+MAF,Saint Martin (French Part),North and Central America,Caribbean,1990,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+MAF,Saint Martin (French Part),North and Central America,Caribbean,2000,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+MAF,Saint Martin (French Part),North and Central America,Caribbean,2010,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+MAF,Saint Martin (French Part),North and Central America,Caribbean,2015,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+MAF,Saint Martin (French Part),North and Central America,Caribbean,2020,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+MAF,Saint Martin (French Part),North and Central America,Caribbean,2025,1240,0.001,24.8,5000,1240,0,0,FAO estimate
+SPM,Saint Pierre and Miquelon,North and Central America,North America,1990,1900,0.002,8.26,23000,1900,0,0,reported
+SPM,Saint Pierre and Miquelon,North and Central America,North America,2000,1670,0.002,7.26,23000,1670,0,0,reported
+SPM,Saint Pierre and Miquelon,North and Central America,North America,2010,1450,0.001,6.3,23000,1450,0,0,reported
+SPM,Saint Pierre and Miquelon,North and Central America,North America,2015,1330,0.001,5.78,23000,1330,0,0,reported
+SPM,Saint Pierre and Miquelon,North and Central America,North America,2020,1210,0.001,5.26,23000,1210,0,0,reported
+SPM,Saint Pierre and Miquelon,North and Central America,North America,2025,1100,0.001,4.78,23000,1090,10,0,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,1990,28520,0.029,73.13,39000,28480,40,4490,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,2000,28540,0.029,73.18,39000,28130,410,4490,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,2010,28550,0.029,73.21,39000,28130,420,4490,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,2015,28550,0.029,73.21,39000,28140,410,4490,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,2020,28560,0.029,73.23,39000,28060,500,4490,reported
+VCT,Saint Vincent and the Grenadines,North and Central America,Caribbean,2025,28560,0.029,73.23,39000,28060,500,4490,reported
+WSM,Samoa,Oceania,,1990,176580,0.177,62.4,283000,125800,50780,60870,reported
+WSM,Samoa,Oceania,,2000,171770,0.172,60.7,283000,122320,49450,59110,reported
+WSM,Samoa,Oceania,,2010,166960,0.167,59,283000,118840,48120,57350,reported
+WSM,Samoa,Oceania,,2015,164560,0.165,58.15,283000,117100,47460,56480,reported
+WSM,Samoa,Oceania,,2020,162160,0.162,58.33,278000,115350,46820,55620,reported
+WSM,Samoa,Oceania,,2025,159760,0.16,57.47,278000,113600,46180,54760,reported
+SMR,San Marino,Europe,,1990,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+SMR,San Marino,Europe,,2000,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+SMR,San Marino,Europe,,2010,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+SMR,San Marino,Europe,,2015,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+SMR,San Marino,Europe,,2020,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+SMR,San Marino,Europe,,2025,1000,0.001,16.67,6000,1000,0,0,FAO estimate
+STP,Sao Tome and Principe,Africa,Western and Central Africa,1990,59070,0.059,61.53,96000,59070,0,28410,reported
+STP,Sao Tome and Principe,Africa,Western and Central Africa,2000,58540,0.059,60.98,96000,58540,0,28000,reported
+STP,Sao Tome and Principe,Africa,Western and Central Africa,2010,58000,0.058,60.42,96000,58000,0,28000,reported
+STP,Sao Tome and Principe,Africa,Western and Central Africa,2015,55030,0.055,57.32,96000,55030,0,28000,reported
+STP,Sao Tome and Principe,Africa,Western and Central Africa,2020,55150,0.055,57.45,96000,55150,0,28000,reported
+STP,Sao Tome and Principe,Africa,Western and Central Africa,2025,55280,0.055,57.58,96000,55280,0,28000,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,1990,2768050,2.768,1.29,214969000,2699960,68090,360170,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,2000,2768050,2.768,1.29,214969000,2699960,68090,360170,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,2010,2768050,2.768,1.29,214969000,2699960,68090,360170,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,2015,2768050,2.768,1.29,214969000,2699960,68090,360170,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,2020,2768050,2.768,1.29,214969000,2699960,68090,360170,reported
+SAU,Saudi Arabia,Asia,Western and Central Asia,2025,2775550,2.776,1.29,214969000,2699960,75590,360170,reported
+SEN,Senegal,Africa,Western and Central Africa,1990,9193360,9.193,47.75,19253000,9183300,10060,1758770,reported
+SEN,Senegal,Africa,Western and Central Africa,2000,9037910,9.038,46.94,19253000,9028350,9560,1728820,reported
+SEN,Senegal,Africa,Western and Central Africa,2010,8882460,8.882,46.14,19253000,8873380,9080,1698860,reported
+SEN,Senegal,Africa,Western and Central Africa,2015,8804740,8.805,45.73,19253000,8777800,26940,1683880,reported
+SEN,Senegal,Africa,Western and Central Africa,2020,8727020,8.727,45.33,19253000,8688410,38610,1668900,reported
+SEN,Senegal,Africa,Western and Central Africa,2025,8649320,8.649,44.92,19253000,8593240,56080,1653930,reported
+SRB,Serbia,Europe,,1990,2313000,2.313,26.45,8746000,2274000,39000,1000,reported
+SRB,Serbia,Europe,,2000,2483200,2.483,28.39,8746000,2320450,162450,1000,reported
+SRB,Serbia,Europe,,2010,2879990,2.88,32.93,8746000,2692900,187100,1000,reported
+SRB,Serbia,Europe,,2015,3078400,3.078,35.2,8746000,2878970,199430,1000,reported
+SRB,Serbia,Europe,,2020,3276800,3.277,37.47,8746000,3065040,211760,1000,reported
+SRB,Serbia,Europe,,2025,3475200,3.475,39.73,8746000,3251120,224080,1000,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,1990,34130,0.034,74.2,46000,29230,4900,2000,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,2000,31960,0.032,69.48,46000,27060,4900,2000,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,2010,29790,0.03,64.76,46000,24890,4900,2000,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,2015,28700,0.029,62.39,46000,23800,4900,2000,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,2020,27610,0.028,60.02,46000,22720,4890,1990,reported
+SYC,Seychelles,Africa,Eastern and Southern Africa,2025,26520,0.027,57.65,46000,21640,4880,1980,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,1990,3126700,3.127,43.32,7218000,3120030,6680,224000,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,2000,2929430,2.929,40.59,7218000,2921580,7850,157000,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,2010,2732160,2.732,37.85,7218000,2717580,14580,113000,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,2015,2633530,2.634,36.49,7218000,2615580,17950,85000,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,2020,2534900,2.535,35.12,7218000,2513590,21310,71070,reported
+SLE,Sierra Leone,Africa,Western and Central Africa,2025,2436270,2.436,33.75,7218000,2411590,24680,71070,reported
+SGP,Singapore,Asia,South and Southeast Asia,1990,14830,0.015,22.13,67000,14830,0,210,reported
+SGP,Singapore,Asia,South and Southeast Asia,2000,17010,0.017,25.39,67000,17010,0,210,reported
+SGP,Singapore,Asia,South and Southeast Asia,2010,17740,0.018,25.27,70200,17740,0,210,reported
+SGP,Singapore,Asia,South and Southeast Asia,2015,16470,0.016,23.23,70900,16470,0,210,reported
+SGP,Singapore,Asia,South and Southeast Asia,2020,15250,0.015,21.24,71800,15250,0,210,reported
+SGP,Singapore,Asia,South and Southeast Asia,2025,14730,0.015,20.52,71800,14730,0,210,reported
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,1990,300,0,8.82,3400,300,0,,FAO estimate
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,2000,300,0,8.82,3400,300,0,,FAO estimate
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,2010,300,0,8.82,3400,300,0,,FAO estimate
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,2015,300,0,8.82,3400,300,0,,FAO estimate
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,2020,300,0,8.82,3400,300,0,,FAO estimate
+SXM,Sint Maarten (Dutch part),North and Central America,Caribbean,2025,300,0,8.82,3400,300,0,,FAO estimate
+SVK,Slovakia,Europe,,1990,1902480,1.902,39.55,4810000,1163690,738790,10580,reported
+SVK,Slovakia,Europe,,2000,1901410,1.901,39.53,4810000,1146330,755080,10580,reported
+SVK,Slovakia,Europe,,2010,1917910,1.918,39.88,4809100,1176710,741200,10580,reported
+SVK,Slovakia,Europe,,2015,1921750,1.922,39.97,4808200,1174910,746840,10580,reported
+SVK,Slovakia,Europe,,2020,1931220,1.931,40.17,4808000,1158730,772490,10580,reported
+SVK,Slovakia,Europe,,2025,1940490,1.94,40.36,4808000,1164290,776200,10580,reported
+SVN,Slovenia,Europe,,1990,1188000,1.188,58.99,2014000,1123290,64710,108850,reported
+SVN,Slovenia,Europe,,2000,1233000,1.233,61.22,2014000,1168290,64710,108850,reported
+SVN,Slovenia,Europe,,2010,1247000,1.247,61.9,2014620,1182290,64710,108850,reported
+SVN,Slovenia,Europe,,2015,1248000,1.248,61.96,2014260,1182270,65730,108260,reported
+SVN,Slovenia,Europe,,2020,1243830,1.244,61.77,2013640,1179390,64440,108270,reported
+SVN,Slovenia,Europe,,2025,1243550,1.244,61.76,2013640,1174030,69520,108270,reported
+SLB,Solomon Islands,Oceania,,1990,2539710,2.54,90.74,2799000,2514740,24970,1988960,reported
+SLB,Solomon Islands,Oceania,,2000,2532340,2.532,90.47,2799000,2507280,25060,1889820,reported
+SLB,Solomon Islands,Oceania,,2010,2524960,2.525,90.21,2799000,2499820,25140,1790670,reported
+SLB,Solomon Islands,Oceania,,2015,2521270,2.521,90.08,2799000,2496090,25190,1741100,reported
+SLB,Solomon Islands,Oceania,,2020,2517600,2.518,89.95,2799000,2492370,25410,1691540,reported
+SLB,Solomon Islands,Oceania,,2025,2513930,2.514,89.82,2799000,2488650,25760,1641980,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,1990,8283500,8.284,13.2,62734000,8279500,4000,,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,2000,7516000,7.516,11.98,62734000,7512000,4000,,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,2010,6748500,6.748,10.76,62734000,6744500,4000,,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,2015,5979000,5.979,9.53,62734000,5975000,4000,,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,2020,5209500,5.21,8.3,62734000,5205500,4000,,reported
+SOM,Somalia,Africa,Eastern and Southern Africa,2025,4829750,4.83,7.7,62734000,4825750,4000,,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,1990,19816560,19.817,16.34,121309000,17901330,1915230,464760,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,2000,20692240,20.692,17.06,121309000,18631870,2060370,454130,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,2010,21567920,21.568,17.78,121309000,19362420,2205510,443500,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,2015,22005760,22.006,18.14,121309000,19727690,2278070,438190,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,2020,22443590,22.444,18.5,121309000,20092960,2350630,432870,reported
+ZAF,South Africa,Africa,Eastern and Southern Africa,2025,22881420,22.881,18.86,121309000,20458230,2423190,427550,reported
+SSD,South Sudan,Africa,Northern Africa,1990,7104200,7.104,11.24,63193000,6388500,715700,,reported
+SSD,South Sudan,Africa,Northern Africa,2000,7114200,7.114,11.26,63193000,6398500,715700,,reported
+SSD,South Sudan,Africa,Northern Africa,2010,7136200,7.136,11.29,63193000,6420500,715700,,reported
+SSD,South Sudan,Africa,Northern Africa,2015,7157000,7.157,11.33,63193000,6441300,715700,,reported
+SSD,South Sudan,Africa,Northern Africa,2020,7152500,7.152,11.32,63193000,6436500,715700,,reported
+SSD,South Sudan,Africa,Northern Africa,2025,7160000,7.16,11.33,63193000,6445200,715700,,reported
+ESP,Spain,Europe,,1990,13904660,13.905,27.84,49944000,11959480,1945190,,reported
+ESP,Spain,Europe,,2000,17093930,17.094,34.26,49900000,14702580,2391340,,reported
+ESP,Spain,Europe,,2010,18566190,18.566,37.13,50001000,15969710,2596490,,reported
+ESP,Spain,Europe,,2015,18575350,18.575,37.18,49966100,15955820,2619530,,reported
+ESP,Spain,Europe,,2020,18982060,18.982,38,49955660,16179550,2802510,,reported
+ESP,Spain,Europe,,2025,19132780,19.133,38.3,49955660,16313610,2819170,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,1990,2369940,2.37,37.79,6271000,2098600,271340,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,2000,2231140,2.231,35.58,6271000,1994200,236940,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,2010,2155960,2.156,34.38,6271000,1951470,204490,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,2015,2098250,2.098,33.9,6189300,1912980,185270,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,2020,2145410,2.145,34.68,6186000,1908980,236430,,reported
+LKA,Sri Lanka,Asia,South and Southeast Asia,2025,2120690,2.121,34.28,6186000,1884260,236430,,reported
+SDN,Sudan,Africa,Northern Africa,1990,28075300,28.075,15.03,186800000,27945050,130250,1136040,reported
+SDN,Sudan,Africa,Northern Africa,2000,26333900,26.334,14.1,186800000,26203650,130250,1136040,reported
+SDN,Sudan,Africa,Northern Africa,2010,24592500,24.593,13.17,186800000,24462250,130250,1136040,reported
+SDN,Sudan,Africa,Northern Africa,2015,23721800,23.722,12.7,186800000,23591550,130250,1136040,reported
+SDN,Sudan,Africa,Northern Africa,2020,22851100,22.851,12.23,186800000,22720850,130250,1136040,reported
+SDN,Sudan,Africa,Northern Africa,2025,21980400,21.98,11.77,186800000,21850150,130250,1136040,reported
+SUR,Suriname,South America,,1990,14866250,14.866,95.3,15600000,14852100,14150,9720650,reported
+SUR,Suriname,South America,,2000,14901980,14.902,95.53,15600000,14887830,14150,9720960,reported
+SUR,Suriname,South America,,2010,14862020,14.862,95.27,15600000,14847870,14150,9721270,reported
+SUR,Suriname,South America,,2015,14838610,14.839,95.12,15600000,14824460,14150,9721580,reported
+SUR,Suriname,South America,,2020,14765460,14.765,94.65,15600000,14751310,14150,9711380,reported
+SUR,Suriname,South America,,2025,14674200,14.674,94.07,15600000,14660050,14150,9701180,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,1990,0,0,0,6100000,0,0,0,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,2000,0,0,0,6100000,0,0,0,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,2010,0,0,0,6099770,0,0,0,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,2015,0,0,0,6099770,0,0,0,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,2020,0,0,0,6021170,0,0,0,reported
+SJM,Svalbard and Jan Mayen Islands,Europe,,2025,0,0,0,6021170,0,0,0,reported
+SWE,Sweden,Europe,,1990,28063000,28.063,68.89,40733970,21245000,6818000,2129000,reported
+SWE,Sweden,Europe,,2000,28163000,28.163,69.14,40733970,20626000,7537000,2129000,reported
+SWE,Sweden,Europe,,2010,28073000,28.073,68.92,40733970,20138000,7935000,2365000,reported
+SWE,Sweden,Europe,,2015,27980000,27.98,68.69,40731060,19792000,8188000,2249000,reported
+SWE,Sweden,Europe,,2020,27934000,27.934,68.59,40728350,19506000,8428000,2096000,reported
+SWE,Sweden,Europe,,2025,27934000,27.934,68.59,40728350,19235000,8699000,2096000,reported
+CHE,Switzerland,Europe,,1990,1153500,1.153,29.18,3952900,971710,182430,42860,reported
+CHE,Switzerland,Europe,,2000,1196180,1.196,30.26,3952400,1025010,171810,42860,reported
+CHE,Switzerland,Europe,,2010,1234720,1.235,31.25,3951600,1074730,160630,42860,reported
+CHE,Switzerland,Europe,,2015,1248700,1.249,31.6,3951600,1091650,157690,42860,reported
+CHE,Switzerland,Europe,,2020,1257860,1.258,31.83,3951600,1099450,159050,42860,reported
+CHE,Switzerland,Europe,,2025,1267020,1.267,32.06,3951600,1107240,160420,42860,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,1990,450990,0.451,2.45,18378000,232840,218150,0,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,2000,460770,0.461,2.51,18378000,232840,227930,0,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,2010,511980,0.512,2.79,18363000,232840,279140,0,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,2015,527270,0.527,2.87,18363000,232840,294430,0,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,2020,527650,0.528,2.87,18363000,232840,294810,0,reported
+SYR,Syrian Arab Republic,Asia,Western and Central Asia,2025,527810,0.528,2.87,18363000,232840,294810,0,reported
+TJK,Tajikistan,Asia,Western and Central Asia,1990,408000,0.408,2.92,13996000,295390,112610,295390,reported
+TJK,Tajikistan,Asia,Western and Central Asia,2000,410000,0.41,2.93,13996000,296840,113160,296000,reported
+TJK,Tajikistan,Asia,Western and Central Asia,2010,410000,0.41,2.93,13996000,296840,113160,296000,reported
+TJK,Tajikistan,Asia,Western and Central Asia,2015,421800,0.422,3.04,13879000,305380,116420,296000,reported
+TJK,Tajikistan,Asia,Western and Central Asia,2020,423000,0.423,3.05,13879000,306250,116750,296000,reported
+TJK,Tajikistan,Asia,Western and Central Asia,2025,424500,0.424,3.06,13879000,307340,117160,296000,reported
+THA,Thailand,Asia,South and Southeast Asia,1990,20235000,20.235,39.61,51089000,16533000,3702000,0,reported
+THA,Thailand,Asia,South and Southeast Asia,2000,20165000,20.165,39.47,51089000,16463000,3702000,0,reported
+THA,Thailand,Asia,South and Southeast Asia,2010,20095000,20.095,39.33,51089000,16393000,3702000,0,reported
+THA,Thailand,Asia,South and Southeast Asia,2015,20060000,20.06,39.26,51089000,16358000,3702000,,reported
+THA,Thailand,Asia,South and Southeast Asia,2020,20337560,20.338,39.81,51089000,16376560,3961000,,reported
+THA,Thailand,Asia,South and Southeast Asia,2025,19647480,19.647,38.46,51089000,16333480,3314000,0,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,1990,1100570,1.101,74.01,1487000,1088840,11730,0,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,2000,1086570,1.087,73.07,1487000,1074840,11730,,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,2010,1072570,1.073,72.13,1487000,1060840,11730,,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,2015,1065570,1.066,71.66,1487000,1053840,11730,,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,2020,1058570,1.059,71.19,1487000,1046840,11730,,reported
+TLS,Timor-Leste,Asia,South and Southeast Asia,2025,1054330,1.054,70.9,1487000,1042600,11730,,reported
+TGO,Togo,Africa,Western and Central Africa,1990,1298060,1.298,23.87,5439000,1277390,20670,0,reported
+TGO,Togo,Africa,Western and Central Africa,2000,1268460,1.268,23.32,5439000,1234460,34000,0,reported
+TGO,Togo,Africa,Western and Central Africa,2010,1238870,1.239,22.78,5439000,1191540,47330,0,reported
+TGO,Togo,Africa,Western and Central Africa,2015,1224070,1.224,22.51,5439000,1170080,54000,0,reported
+TGO,Togo,Africa,Western and Central Africa,2020,1209260,1.209,22.23,5439000,1148620,60700,0,reported
+TGO,Togo,Africa,Western and Central Africa,2025,1224460,1.224,22.51,5439000,1128760,95700,0,reported
+TKL,Tokelau,Oceania,,1990,0,0,0,1000,0,0,0,FAO estimate
+TKL,Tokelau,Oceania,,2000,0,0,0,1000,0,0,0,FAO estimate
+TKL,Tokelau,Oceania,,2010,0,0,0,1000,0,0,0,FAO estimate
+TKL,Tokelau,Oceania,,2015,0,0,0,1000,0,0,0,FAO estimate
+TKL,Tokelau,Oceania,,2020,0,0,0,1000,0,0,0,FAO estimate
+TKL,Tokelau,Oceania,,2025,0,0,0,1000,0,0,0,FAO estimate
+TON,Tonga,Oceania,,1990,8730,0.009,12.13,72000,8230,500,2290,reported
+TON,Tonga,Oceania,,2000,8730,0.009,12.13,72000,8230,500,2290,reported
+TON,Tonga,Oceania,,2010,8730,0.009,12.13,72000,8230,500,2290,reported
+TON,Tonga,Oceania,,2015,8730,0.009,12.13,72000,8230,500,2290,reported
+TON,Tonga,Oceania,,2020,8730,0.009,12.13,72000,8230,500,2290,reported
+TON,Tonga,Oceania,,2025,8730,0.009,12.13,72000,8230,500,2290,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,1990,240900,0.241,46.96,513000,196880,44020,62400,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,2000,236650,0.237,46.13,513000,192630,44020,62400,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,2010,232410,0.232,45.3,513000,188390,44020,62400,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,2015,230290,0.23,44.89,513000,186270,44020,62400,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,2020,228170,0.228,44.48,513000,184150,44020,62400,reported
+TTO,Trinidad and Tobago,North and Central America,Caribbean,2025,226050,0.226,44.06,513000,182030,44020,62400,reported
+TUN,Tunisia,Africa,Northern Africa,1990,643980,0.644,4.15,15536000,570020,73950,0,reported
+TUN,Tunisia,Africa,Northern Africa,2000,667840,0.668,4.3,15536000,560520,107320,0,reported
+TUN,Tunisia,Africa,Northern Africa,2010,703430,0.703,4.53,15536000,551020,152410,0,reported
+TUN,Tunisia,Africa,Northern Africa,2015,704930,0.705,4.54,15536000,546270,158660,0,reported
+TUN,Tunisia,Africa,Northern Africa,2020,699000,0.699,4.5,15536000,541520,157480,0,reported
+TUN,Tunisia,Africa,Northern Africa,2025,687490,0.687,4.43,15536000,536770,150720,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,1990,19783480,19.783,25.71,76963000,19237500,545980,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,2000,20148350,20.148,26.18,76963000,19592650,555700,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,2010,21083080,21.083,27.39,76963000,20461070,622010,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,2015,21630300,21.63,28.1,76963000,20932190,698110,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,2020,22220360,22.22,28.87,76963000,21503020,717340,0,reported
+TUR,Türkiye,Asia,Western and Central Asia,2025,22805760,22.806,29.63,76963000,22050750,755010,0,reported
+TKM,Turkmenistan,Asia,Western and Central Asia,1990,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TKM,Turkmenistan,Asia,Western and Central Asia,2000,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TKM,Turkmenistan,Asia,Western and Central Asia,2010,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TKM,Turkmenistan,Asia,Western and Central Asia,2015,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TKM,Turkmenistan,Asia,Western and Central Asia,2020,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TKM,Turkmenistan,Asia,Western and Central Asia,2025,2330000,2.33,4.96,46993000,2180000,150000,104000,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,1990,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,2000,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,2010,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,2015,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,2020,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TCA,Turks and Caicos Islands,North and Central America,Caribbean,2025,10520,0.011,11.07,95000,10520,0,,FAO estimate
+TUV,Tuvalu,Oceania,,1990,1030,0.001,34.33,3000,1030,0,0,reported
+TUV,Tuvalu,Oceania,,2000,1030,0.001,34.33,3000,1030,0,0,reported
+TUV,Tuvalu,Oceania,,2010,1030,0.001,34.33,3000,1030,0,0,reported
+TUV,Tuvalu,Oceania,,2015,1030,0.001,34.33,3000,1030,0,0,reported
+TUV,Tuvalu,Oceania,,2020,1030,0.001,34.33,3000,1030,0,0,reported
+TUV,Tuvalu,Oceania,,2025,1030,0.001,34.33,3000,1030,0,0,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,1990,4548030,4.548,22.76,19981000,4378060,169970,,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,2000,3400840,3.401,17.02,19981000,3132480,268360,,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,2010,2899370,2.899,14.46,20052000,2532610,366760,,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,2015,2648640,2.649,13.21,20052000,2232680,415960,,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,2020,2508160,2.508,12.51,20052000,2043010,465160,,reported
+UGA,Uganda,Africa,Eastern and Southern Africa,2025,2367670,2.368,11.81,20052000,1853340,514350,,reported
+UKR,Ukraine,Europe,,1990,9274000,9.274,16.01,57935000,4707000,4567000,23400,FAO estimate
+UKR,Ukraine,Europe,,2000,9510000,9.51,16.41,57935000,4815000,4695000,23400,FAO estimate
+UKR,Ukraine,Europe,,2010,9548000,9.548,16.48,57932000,4731000,4817000,23400,FAO estimate
+UKR,Ukraine,Europe,,2015,9700000,9.7,16.74,57929000,4828000,4872000,23400,FAO estimate
+UKR,Ukraine,Europe,,2020,9900000,9.9,17.09,57940000,5052000,4848000,23400,FAO estimate
+UKR,Ukraine,Europe,,2025,10090000,10.09,17.41,57940000,5242000,4848000,23400,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,1990,314770,0.315,4.43,7102000,310970,3800,,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,2000,314970,0.315,4.43,7102000,310970,4000,,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,2010,319550,0.32,4.5,7102000,310970,8580,,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,2015,321220,0.321,4.52,7102000,310970,10250,,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,2020,322900,0.323,4.55,7102000,310970,11930,,FAO estimate
+ARE,United Arab Emirates,Asia,Western and Central Asia,2025,324580,0.325,4.57,7102000,310970,13610,,FAO estimate
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,1990,2778000,2.778,11.48,24193000,344000,2434000,0,reported
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,2000,2954000,2.954,12.21,24193000,344000,2610000,0,reported
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,2010,3059000,3.059,12.64,24193000,344000,2715000,0,reported
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,2015,3155000,3.155,13.04,24193000,344000,2811000,0,reported
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,2020,3215000,3.215,13.29,24193000,344000,2871000,0,reported
+GBR,United Kingdom of Great Britain and Northern Ireland,Europe,,2025,3278000,3.278,13.55,24193000,344000,2934000,0,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,1990,58165000,58.165,65.66,88580000,57611970,553040,,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,2000,54135000,54.135,61.11,88580000,53581970,553040,,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,2010,50105000,50.105,56.56,88580000,49551970,553040,,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,2015,48090000,48.09,54.29,88580000,47536970,553040,,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,2020,45745000,45.745,51.64,88580000,45191970,553040,,reported
+TZA,United Republic of Tanzania,Africa,Eastern and Southern Africa,2025,43400000,43.4,49,88580000,42846970,553040,,reported
+USA,United States of America,North and Central America,North America,1990,302450000,302.45,33.02,915896000,284512000,17938000,,reported
+USA,United States of America,North and Central America,North America,2000,303536000,303.536,33.13,916192000,280976000,22560000,,reported
+USA,United States of America,North and Central America,North America,2010,308720000,308.72,33.75,914742000,283156000,25564000,,reported
+USA,United States of America,North and Central America,North America,2015,310095000,310.095,33.9,914742000,283731000,26364000,,reported
+USA,United States of America,North and Central America,North America,2020,309255000,309.255,33.81,914742000,281793000,27462000,,reported
+USA,United States of America,North and Central America,North America,2025,308895000,308.895,33.77,914742000,281472000,27423000,44516000,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,1990,20410,0.02,58.31,35000,20410,0,0,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,2000,19290,0.019,55.11,35000,19290,0,0,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,2010,18430,0.018,52.66,35000,18430,0,0,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,2015,19160,0.019,54.74,35000,19160,0,0,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,2020,19910,0.02,56.89,35000,19910,0,0,reported
+VIR,United States Virgin Islands,North and Central America,Caribbean,2025,20660,0.021,59.03,35000,20660,0,0,reported
+URY,Uruguay,South America,,1990,879440,0.879,5.02,17502000,700510,178930,133380,reported
+URY,Uruguay,South America,,2000,1336290,1.336,7.64,17502000,737400,598890,133400,reported
+URY,Uruguay,South America,,2010,1695930,1.696,9.69,17502000,825510,870420,133400,reported
+URY,Uruguay,South America,,2015,1834390,1.834,10.48,17502000,839000,995390,133400,reported
+URY,Uruguay,South America,,2020,1932030,1.932,11.04,17502000,844920,1087110,133410,reported
+URY,Uruguay,South America,,2025,2045390,2.045,11.69,17502000,847180,1198210,133430,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,1990,2549370,2.549,5.85,43596500,1356260,1193110,210300,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,2000,2961460,2.961,6.79,43596500,1416420,1545040,210300,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,2010,3349600,3.35,7.68,43589200,1356260,1993340,210300,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,2015,3549400,3.549,8.06,44060000,1393400,2156000,210300,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,2020,3689000,3.689,8.37,44065000,1422980,2266680,210300,reported
+UZB,Uzbekistan,Asia,Western and Central Asia,2025,3894190,3.894,8.84,44065000,1510000,2384190,210300,reported
+VUT,Vanuatu,Oceania,,1990,990890,0.991,81.29,1219000,971070,19820,,reported
+VUT,Vanuatu,Oceania,,2000,967050,0.967,79.33,1219000,947700,19340,,reported
+VUT,Vanuatu,Oceania,,2010,943200,0.943,77.37,1219000,924340,18860,,reported
+VUT,Vanuatu,Oceania,,2015,931280,0.931,76.4,1219000,912650,18620,,reported
+VUT,Vanuatu,Oceania,,2020,919360,0.919,75.42,1219000,900970,18400,,reported
+VUT,Vanuatu,Oceania,,2025,907440,0.907,74.44,1219000,889290,18180,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,1990,50483580,50.484,57.23,88205000,50114020,369560,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,2000,49231580,49.232,55.81,88205000,48503970,727610,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,2010,48382050,48.382,54.85,88205000,47452430,929620,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,2015,47879230,47.879,54.28,88205000,46865500,1013730,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,2020,47334700,47.335,53.66,88205000,46278560,1056140,,reported
+VEN,Venezuela (Bolivarian Republic of),South America,,2025,47088240,47.088,53.39,88205000,45978030,1110210,,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,1990,9375960,9.376,30.14,31106000,8630960,745000,1017170,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,2000,11784100,11.784,37.88,31106000,10180560,1603540,900050,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,2010,13388060,13.388,42.73,31329400,10769410,2618650,822680,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,2015,14061860,14.062,44.87,31338300,10869490,3192370,677040,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,2020,14677220,14.677,46.83,31342900,10985950,3691270,604740,reported
+VNM,Viet Nam,Asia,South and Southeast Asia,2025,14790080,14.79,47.19,31342900,10859490,3930590,584800,reported
+WLF,Wallis and Futuna Islands,Oceania,,1990,9630,0.01,68.79,14000,9380,250,400,reported
+WLF,Wallis and Futuna Islands,Oceania,,2000,9140,0.009,65.29,14000,8720,410,380,reported
+WLF,Wallis and Futuna Islands,Oceania,,2010,9480,0.009,67.71,14000,9030,440,370,reported
+WLF,Wallis and Futuna Islands,Oceania,,2015,9920,0.01,70.86,14000,9510,410,360,reported
+WLF,Wallis and Futuna Islands,Oceania,,2020,10370,0.01,74.07,14000,9990,380,360,reported
+WLF,Wallis and Futuna Islands,Oceania,,2025,10820,0.011,77.29,14000,10470,360,360,reported
+ESH,Western Sahara,Africa,Northern Africa,1990,605450,0.605,2.28,26600000,605450,0,0,FAO estimate
+ESH,Western Sahara,Africa,Northern Africa,2000,539540,0.54,2.03,26600000,539540,0,0,FAO estimate
+ESH,Western Sahara,Africa,Northern Africa,2010,537230,0.537,2.02,26600000,537230,0,0,FAO estimate
+ESH,Western Sahara,Africa,Northern Africa,2015,539500,0.539,2.03,26600000,539500,0,0,FAO estimate
+ESH,Western Sahara,Africa,Northern Africa,2020,533210,0.533,2,26600000,533210,0,0,FAO estimate
+ESH,Western Sahara,Africa,Northern Africa,2025,529220,0.529,1.99,26600000,529220,0,0,FAO estimate
+YEM,Yemen,Asia,Western and Central Asia,1990,549000,0.549,1.04,52797000,384300,164700,15370,reported
+YEM,Yemen,Asia,Western and Central Asia,2000,549000,0.549,1.04,52797000,384300,164700,15370,reported
+YEM,Yemen,Asia,Western and Central Asia,2010,549000,0.549,1.04,52797000,384300,164700,15370,reported
+YEM,Yemen,Asia,Western and Central Asia,2015,549000,0.549,1.04,52797000,384300,164700,15370,reported
+YEM,Yemen,Asia,Western and Central Asia,2020,549000,0.549,1.04,52797000,384300,164700,15370,reported
+YEM,Yemen,Asia,Western and Central Asia,2025,549000,0.549,1.04,52797000,384300,164700,15370,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,1990,47412000,47.412,63.78,74339000,47355110,56890,,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,2000,47054000,47.054,63.3,74339000,46997540,56460,,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,2010,46696000,46.696,62.81,74339000,46639960,56040,,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,2015,45755100,45.755,61.55,74339000,45700830,55010,,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,2020,45360070,45.36,61.02,74339000,45305640,54430,,reported
+ZMB,Zambia,Africa,Eastern and Southern Africa,2025,44874290,44.874,60.36,74339000,44820450,53850,,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,1990,16715380,16.715,43.21,38685000,16325910,389470,1306070,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,2000,15658190,15.658,40.48,38685000,15293350,364840,1223470,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,2010,14601000,14.601,37.74,38685000,14260800,340200,1140860,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,2015,14302670,14.303,36.97,38685000,13969410,333250,1117550,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,2020,14031010,14.031,36.27,38685000,13704080,326920,1096330,reported
+ZWE,Zimbabwe,Africa,Eastern and Southern Africa,2025,13766010,13.766,35.58,38685000,13445270,320750,1075620,reported

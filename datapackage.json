@@ -1,0 +1,536 @@
+{
+  "name": "forest-area",
+  "title": "Forest Area by Country",
+  "description": "Forest area for 236 countries and areas in 1990, 2000, 2010, 2015, 2020 and 2025, with planted and primary forest. The world has about 200 million fewer hectares than in 1990, but China added 70 million.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "forest area by country",
+    "forest cover by country",
+    "percent of land covered by forest",
+    "deforestation by country",
+    "countries losing the most forest",
+    "countries gaining forest",
+    "world forest area over time",
+    "planted forest area by country",
+    "primary forest area by country",
+    "FAO Forest Resources Assessment 2025",
+    "net forest loss per year",
+    "forest area as a share of land"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "FAO corporate statistical databases, which include the Global Forest Resources Assessments: \"licensed under the Creative Commons Attribution-4.0 International licence (CC BY 4.0) ... as complemented by the Terms of Use\" (no endorsement by FAO, no use promoting a commercial enterprise, credit to FAO in a set form)",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAO, Global Forest Resources Assessment 2025: FRA platform bulk download (all countries)",
+      "path": "https://fra-data.fao.org/api/file/bulk-download?assessmentName=fra&cycleName=2025&countryIso=WO"
+    },
+    {
+      "title": "FAO, Global Forest Resources Assessment 2025",
+      "path": "https://www.fao.org/forest-resources-assessment/en/"
+    },
+    {
+      "title": "FAO Statistical Database Terms of Use",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/forest-area.csv",
+      "name": "by-country-and-year",
+      "title": "Forest area by country and FRA reporting year, 1990 to 2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code as FRA lists it."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Country or area name as FRA lists it (236 countries and areas)."
+          },
+          {
+            "name": "fao_region",
+            "type": "string",
+            "description": "FAO region the country belongs to in the FRA platform: Africa, Asia, Europe, North and Central America, Oceania or South America.",
+            "constraints": {
+              "enum": [
+                "Africa",
+                "Asia",
+                "Europe",
+                "North and Central America",
+                "Oceania",
+                "South America"
+              ]
+            }
+          },
+          {
+            "name": "fao_subregion",
+            "type": "string",
+            "description": "FAO subregion where FRA assigns one (Africa, Asia and the Americas only; blank for Europe, Oceania and South America): Eastern and Southern Africa, Western and Central Africa, Northern Africa, Western and Central Asia, South and Southeast Asia, East Asia, Caribbean, Central America, North America."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "FRA reporting year: 1990, 2000, 2010, 2015, 2020 or 2025.",
+            "constraints": {
+              "enum": [
+                1990,
+                2000,
+                2010,
+                2015,
+                2020,
+                2025
+              ]
+            }
+          },
+          {
+            "name": "forest_area_ha",
+            "type": "integer",
+            "description": "Forest area in hectares (FRA table 1a): land of more than 0.5 ha with trees taller than 5 m and canopy cover above 10%, or trees able to reach those thresholds; excludes land mainly in agricultural or urban use.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "forest_area_mha",
+            "type": "number",
+            "description": "Forest area in million hectares, 3 decimals (the same figure as forest_area_ha)."
+          },
+          {
+            "name": "forest_pct_land",
+            "type": "number",
+            "description": "Forest area as a percent of land area (forest_area_ha / land_area_ha), 2 decimals. Blank where land area is zero."
+          },
+          {
+            "name": "land_area_ha",
+            "type": "integer",
+            "description": "Land area in hectares as FRA reports it for that year (excludes inland water; the same every year for most countries)."
+          },
+          {
+            "name": "naturally_regenerating_ha",
+            "type": "integer",
+            "description": "Naturally regenerating forest in hectares (FRA 1b). Blank where the country did not report it (a few territories)."
+          },
+          {
+            "name": "planted_ha",
+            "type": "integer",
+            "description": "Planted forest in hectares (FRA 1b): plantation forest plus other planted forest. Together with naturally regenerating forest it partitions forest area, though reported values can differ slightly. Blank where not reported."
+          },
+          {
+            "name": "primary_ha",
+            "type": "integer",
+            "description": "Primary forest in hectares (FRA 1b): naturally regenerated forest of native species with no clearly visible indications of human activities and ecological processes not significantly disturbed. A subset of naturally regenerating forest. Blank for the 69 countries that did not report it in 2025 (sometimes more in earlier years)."
+          },
+          {
+            "name": "forest_area_source",
+            "type": "string",
+            "description": "reported if the country's own report gave the forest area for that year (FRA flag A); FAO estimate if FAO filled it in by a desk study for a country that did not report (flag I). 42 countries are FAO estimates in every year.",
+            "constraints": {
+              "enum": [
+                "reported",
+                "FAO estimate"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/forest-area-regions.csv",
+      "name": "by-region-and-year",
+      "title": "Forest area for the world and FAO regions and subregions, by FRA reporting year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "World, an FAO region or an FAO subregion."
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "world, region or subregion. Subregions sit inside regions (Africa, Asia and the Americas); do not add levels together.",
+            "constraints": {
+              "enum": [
+                "world",
+                "region",
+                "subregion"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "FRA reporting year.",
+            "constraints": {
+              "enum": [
+                1990,
+                2000,
+                2010,
+                2015,
+                2020,
+                2025
+              ]
+            }
+          },
+          {
+            "name": "forest_area_ha",
+            "type": "integer",
+            "description": "Sum of the country forest areas in hectares.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "forest_area_mha",
+            "type": "number",
+            "description": "Sum of the country forest areas, million hectares, 3 decimals."
+          },
+          {
+            "name": "forest_pct_land",
+            "type": "number",
+            "description": "Forest area as a percent of land area, 2 decimals."
+          },
+          {
+            "name": "land_area_ha",
+            "type": "integer",
+            "description": "Sum of the country land areas in hectares."
+          },
+          {
+            "name": "naturally_regenerating_ha",
+            "type": "integer",
+            "description": "Sum over countries that report naturally regenerating forest, hectares."
+          },
+          {
+            "name": "planted_ha",
+            "type": "integer",
+            "description": "Sum over countries that report planted forest, hectares."
+          },
+          {
+            "name": "primary_ha",
+            "type": "integer",
+            "description": "Sum over countries that report primary forest, hectares. A floor, not a total: see countries_reporting_primary."
+          },
+          {
+            "name": "countries",
+            "type": "integer",
+            "description": "Number of countries and areas in the group."
+          },
+          {
+            "name": "countries_reporting_primary",
+            "type": "integer",
+            "description": "Number of countries in the group with a primary forest value that year."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/forest-change.csv",
+      "name": "by-country-and-period",
+      "title": "Net change in forest area by country and period",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code as FRA lists it."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Country or area name as FRA lists it (236 countries and areas)."
+          },
+          {
+            "name": "fao_region",
+            "type": "string",
+            "description": "FAO region the country belongs to in the FRA platform: Africa, Asia, Europe, North and Central America, Oceania or South America.",
+            "constraints": {
+              "enum": [
+                "Africa",
+                "Asia",
+                "Europe",
+                "North and Central America",
+                "Oceania",
+                "South America"
+              ]
+            }
+          },
+          {
+            "name": "fao_subregion",
+            "type": "string",
+            "description": "FAO subregion where FRA assigns one (Africa, Asia and the Americas only; blank for Europe, Oceania and South America): Eastern and Southern Africa, Western and Central Africa, Northern Africa, Western and Central Asia, South and Southeast Asia, East Asia, Caribbean, Central America, North America."
+          },
+          {
+            "name": "period",
+            "type": "string",
+            "description": "FRA interval: 1990-2000, 2000-2010, 2010-2015, 2015-2020 or 2020-2025; 1990-2025 is the whole span.",
+            "constraints": {
+              "enum": [
+                "1990-2000",
+                "2000-2010",
+                "2010-2015",
+                "2015-2020",
+                "2020-2025",
+                "1990-2025"
+              ]
+            }
+          },
+          {
+            "name": "start_year",
+            "type": "integer",
+            "description": "First year of the period."
+          },
+          {
+            "name": "end_year",
+            "type": "integer",
+            "description": "Last year of the period."
+          },
+          {
+            "name": "forest_start_ha",
+            "type": "integer",
+            "description": "Forest area at the start year, hectares."
+          },
+          {
+            "name": "forest_end_ha",
+            "type": "integer",
+            "description": "Forest area at the end year, hectares."
+          },
+          {
+            "name": "net_change_ha",
+            "type": "integer",
+            "description": "Forest area at the end year minus the start year, hectares. Negative is a net loss."
+          },
+          {
+            "name": "net_change_mha",
+            "type": "number",
+            "description": "Net change in million hectares, 3 decimals."
+          },
+          {
+            "name": "net_change_ha_per_year",
+            "type": "integer",
+            "description": "Net change divided by the years in the period, hectares a year."
+          },
+          {
+            "name": "annual_change_pct",
+            "type": "number",
+            "description": "Compound annual rate of change of forest area over the period, percent a year (3 decimals). Blank where start or end area is zero."
+          },
+          {
+            "name": "deforestation_ha_per_year",
+            "type": "integer",
+            "description": "Deforestation in hectares a year as the country reported it to FRA (conversion of forest to other land use). Blank for countries that did not report it (112 of 236 in 2020-2025) and for 1990-2025."
+          },
+          {
+            "name": "expansion_ha_per_year",
+            "type": "integer",
+            "description": "Forest expansion in hectares a year as reported (afforestation plus natural expansion). Blank where not reported."
+          },
+          {
+            "name": "afforestation_ha_per_year",
+            "type": "integer",
+            "description": "Afforestation (planting on land that was not forest) in hectares a year, as reported. Blank where not reported."
+          },
+          {
+            "name": "natural_expansion_ha_per_year",
+            "type": "integer",
+            "description": "Natural expansion of forest onto other land in hectares a year, as reported. Blank where not reported."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-forest-area",
+      "title": "World forest area, 1990 to 2025",
+      "description": "Forest area of the world in million hectares, from the country reports in FAO's 2025 assessment. It fell from 4,344 million in 1990 to 4,140 million in 2025, a net loss of 203 million hectares (5%). The axis starts at 4,000.",
+      "resourceName": "by-region-and-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            4000,
+            4400
+          ],
+          "label": "Forest area (million ha)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "forest_area_mha",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "name",
+                "eq": "World"
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "forest_area_mha",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 3,
+            "filter": [
+              {
+                "field": "name",
+                "eq": "World"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1990,
+                "v": 4343.5,
+                "label": "1990: 4,344 million ha"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": -14,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "v": 4236.6,
+                "label": "2000: 4,237"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 8,
+            "dy": -14,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 4140.5,
+                "label": "2025: 4,140"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 0,
+            "dy": -14,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "biggest-net-losses",
+      "title": "Biggest net losses of forest since 1990",
+      "description": "Net change in forest area from 1990 to 2025, in million hectares, for the countries that lost at least 7 million. Brazil lost 132 million, about two thirds of the world's net loss, ahead of the DR Congo (21 million) and Indonesia (20 million).",
+      "resourceName": "by-country-and-period",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 190,
+        "x": {
+          "grid": true,
+          "label": "Net change 1990 to 2025 (million ha)"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "net_change_mha",
+            "y": "name",
+            "fill": "#111827",
+            "sort": "-net_change_mha",
+            "filter": [
+              {
+                "field": "period",
+                "eq": "1990-2025"
+              },
+              {
+                "field": "net_change_mha",
+                "lte": -7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "biggest-net-gains",
+      "title": "Biggest net gains of forest since 1990",
+      "description": "Net change in forest area from 1990 to 2025, in million hectares, for the countries that gained at least 3 million. China added 70 million, from 157 to 227, and Russia 21 million; India, Canada and the United States each added 6 to 9 million.",
+      "resourceName": "by-country-and-period",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 190,
+        "x": {
+          "grid": true,
+          "label": "Net change 1990 to 2025 (million ha)"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "net_change_mha",
+            "y": "name",
+            "fill": "#111827",
+            "sort": "net_change_mha",
+            "filter": [
+              {
+                "field": "period",
+                "eq": "1990-2025"
+              },
+              {
+                "field": "net_change_mha",
+                "gte": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

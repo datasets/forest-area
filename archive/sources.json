@@ -2,18 +2,18 @@
   {
     "url": "https://fra-data.fao.org/api/file/bulk-download?assessmentName=fra&cycleName=2025&countryIso=WO",
     "file": "FRA_Years.csv",
-    "retrieved": "2026-12-05",
-    "bytes": 1641460,
-    "sha256": "c9903dfdd58f383f7daf10b6bc1a7d9f766d27fa5fa8c86dcdcca1753a6beab3",
-    "note": "from FRA_Years_2026-12-05.csv in the FRA 2025 bulk download (zip's own file name carries the download date)"
+    "retrieved": "2026-12-11",
+    "bytes": 1641438,
+    "sha256": "a450f816c658ff25a3ed37549ed5de09cf05eb099bbbbae327463c7499517577",
+    "note": "from FRA_Years_2026-12-11.csv in the FRA 2025 bulk download (zip's own file name carries the download date)"
   },
   {
     "url": "https://fra-data.fao.org/api/file/bulk-download?assessmentName=fra&cycleName=2025&countryIso=WO",
     "file": "Intervals.csv",
-    "retrieved": "2026-12-05",
-    "bytes": 133183,
-    "sha256": "2c975bd46adc23f65c0a38176b1cffa97afee79ca824853645eb4b57e93d8bff",
-    "note": "from Intervals_2026-12-05.csv in the FRA 2025 bulk download (zip's own file name carries the download date)"
+    "retrieved": "2026-12-11",
+    "bytes": 133173,
+    "sha256": "16f1f78ceb47d53764ae0ee881c30ab01b0ed3a3b995092e031dba1a0f0bce3b",
+    "note": "from Intervals_2026-12-11.csv in the FRA 2025 bulk download (zip's own file name carries the download date)"
   },
   {
     "url": "https://fra-data.fao.org/api/file/bulk-download?assessmentName=fra&cycleName=2025&countryIso=WO",
@@ -26,25 +26,25 @@
   {
     "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
     "file": "fao-statistical-database-terms-of-use.html",
-    "retrieved": "2026-12-05",
+    "retrieved": "2026-12-11",
     "bytes": 37279,
-    "sha256": "24cca91ce0ea4c810032eedcf560c89842d6886c01eda0ae56212aeded2fa4bf",
+    "sha256": "7257497fe3cec589ef98177bf84bb5517e9496bce8d9d2729c1b5e1e7b2a1c6e",
     "note": "page for provenance (script blocks emptied, a social-profile token in the FAO footer redacted)"
   },
   {
     "url": "https://www.fao.org/contact-us/terms/en/",
     "file": "fao-terms-and-conditions.html",
-    "retrieved": "2026-12-05",
-    "bytes": 38057,
-    "sha256": "07eec8f51ed4e8add4da61bef8b830b942f445fe37eb6e87c4131d70aad474ec",
+    "retrieved": "2026-12-11",
+    "bytes": 38074,
+    "sha256": "89f512d6c7978fab4917fce076384c26afef9e1ec98b35e00c909a47dd6579b7",
     "note": "page for provenance (script blocks emptied, a social-profile token in the FAO footer redacted)"
   },
   {
     "url": "https://www.fao.org/forest-resources-assessment/en/",
     "file": "fra-home.html",
-    "retrieved": "2026-12-05",
+    "retrieved": "2026-12-11",
     "bytes": 74185,
-    "sha256": "1285973fdaf58fb2e39535acf8762fbe1e9e77c0e4079ae5006b59a806ee44ff",
+    "sha256": "500065da92b31b620f911211ffd4575bc796523464a1853a00d8df1f9cffe2bf",
     "note": "page for provenance (script blocks emptied, a social-profile token in the FAO footer redacted)"
   },
   {

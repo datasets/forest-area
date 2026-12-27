@@ -1,4 +1,4 @@
-The world has about 4.1 billion hectares of forest, 32% of its land, and about 200 million hectares less than in 1990: a net loss of 5% in 35 years. This dataset gives forest area for 236 countries and areas in 1990, 2000, 2010, 2015, 2020 and 2025 from FAO's Global Forest Resources Assessment 2025, with forest as a share of land, net change per year, naturally regenerating, planted and primary forest, and totals for the world and FAO's regions.
+Japan is more forested than Brazil: trees cover 68% of its land, against 58%. The world has about 4.1 billion hectares of forest, 200 million less than in 1990. This dataset gives forest area for 236 countries and areas in 1990, 2000, 2010, 2015, 2020 and 2025 from FAO's Global Forest Resources Assessment 2025, with forest as a share of land, net change per year, naturally regenerating, planted and primary forest, and totals for the world and FAO's regions.
 
 ## What stands out
 
